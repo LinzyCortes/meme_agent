@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T02:24:44.530192+00:00",
+  "last_updated": "2026-11-30T06:54:37.434958+00:00",
   "wallet_activity": [
     {
       "label": "Smart Money (auto, 8x)",
@@ -2837,6 +2837,15 @@
     },
     {
       "address": "0x19de269b2c93b5f2cbf7b411acfaf6a709647e47",
+      "chain": "ethereum",
+      "appearances": 2,
+      "evidence_tokens": [
+        "ethereum:DCTY:0x2405e4c5417321976256018b683b31383cd9acba",
+        "ethereum:KURO:0xe898877656f0579ffc4cafd335134a38e8e270e4"
+      ]
+    },
+    {
+      "address": "0x334db74d84faa64b424394314da1fc11b73dcfe6",
       "chain": "ethereum",
       "appearances": 2,
       "evidence_tokens": [

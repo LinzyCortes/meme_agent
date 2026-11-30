@@ -2488,7 +2488,8 @@
   "0x334db74d84faa64b424394314da1fc11b73dcfe6": {
     "chain": "ethereum",
     "evidence_tokens": [
-      "ethereum:DCTY:0x2405e4c5417321976256018b683b31383cd9acba"
+      "ethereum:DCTY:0x2405e4c5417321976256018b683b31383cd9acba",
+      "ethereum:KURO:0xe898877656f0579ffc4cafd335134a38e8e270e4"
     ]
   },
   "0xa331d7b401a11f171dc1e02cab2a2012dc1c8478": {
@@ -2614,6 +2615,18 @@
     "chain": "ethereum",
     "evidence_tokens": [
       "ethereum:GROKTIMUS:0x53d6a406eb6f20eae83e9affda62f04a16d93a00"
+    ]
+  },
+  "0xe19a34159fedeef0ef2ee9720a665df85a85c667": {
+    "chain": "ethereum",
+    "evidence_tokens": [
+      "ethereum:KURO:0xe898877656f0579ffc4cafd335134a38e8e270e4"
+    ]
+  },
+  "0xf115883ff79db2a066872631076def6faccdc78e": {
+    "chain": "ethereum",
+    "evidence_tokens": [
+      "ethereum:KURO:0xe898877656f0579ffc4cafd335134a38e8e270e4"
     ]
   }
 }
