@@ -2246,18 +2246,21 @@
   "0xb9b8e6aa42005712f6078710dd9b33b9684989f7": {
     "chain": "ethereum",
     "evidence_tokens": [
+      "ethereum:PQC:0x806587af27feb51da0f90922caffab1155c409a7",
       "ethereum:\u5c71\u6d77\u575e:0x3da0f6c961015190c388a2765e4d65a85277322b"
     ]
   },
   "0x6ccfb83aab427c45ed183fddd429bceb1f606bf1": {
     "chain": "ethereum",
     "evidence_tokens": [
+      "ethereum:PQC:0x806587af27feb51da0f90922caffab1155c409a7",
       "ethereum:\u5c71\u6d77\u575e:0x3da0f6c961015190c388a2765e4d65a85277322b"
     ]
   },
   "0x165022491ed6c9906148597268c74aa72847089a": {
     "chain": "ethereum",
     "evidence_tokens": [
+      "ethereum:PQC:0x806587af27feb51da0f90922caffab1155c409a7",
       "ethereum:\u5c71\u6d77\u575e:0x3da0f6c961015190c388a2765e4d65a85277322b"
     ]
   },
@@ -2282,12 +2285,14 @@
   "0x368678317c69fd230c208f9c73da3e87900a21dc": {
     "chain": "ethereum",
     "evidence_tokens": [
+      "ethereum:PQC:0x806587af27feb51da0f90922caffab1155c409a7",
       "ethereum:\u5c71\u6d77\u575e:0x3da0f6c961015190c388a2765e4d65a85277322b"
     ]
   },
   "0x56be8ee9913696bed5a6e8ae94c1a4619d4388d5": {
     "chain": "ethereum",
     "evidence_tokens": [
+      "ethereum:PQC:0x806587af27feb51da0f90922caffab1155c409a7",
       "ethereum:\u5c71\u6d77\u575e:0x3da0f6c961015190c388a2765e4d65a85277322b"
     ]
   },
@@ -2627,6 +2632,48 @@
     "chain": "ethereum",
     "evidence_tokens": [
       "ethereum:KURO:0xe898877656f0579ffc4cafd335134a38e8e270e4"
+    ]
+  },
+  "0x0b10e23cf351686a6992ac97b0275e66100b1aa0": {
+    "chain": "ethereum",
+    "evidence_tokens": [
+      "ethereum:PQC:0x806587af27feb51da0f90922caffab1155c409a7"
+    ]
+  },
+  "0xef8004e03caa20b3208b7d804903a5e4b0fc9677": {
+    "chain": "ethereum",
+    "evidence_tokens": [
+      "ethereum:PQC:0x806587af27feb51da0f90922caffab1155c409a7"
+    ]
+  },
+  "0x3b9998c51619d4bca3b7c0875248290c89f50dd3": {
+    "chain": "ethereum",
+    "evidence_tokens": [
+      "ethereum:PQC:0x806587af27feb51da0f90922caffab1155c409a7"
+    ]
+  },
+  "0xac6fcc19bc6e632b74d67b60240408be75e23b43": {
+    "chain": "ethereum",
+    "evidence_tokens": [
+      "ethereum:PQC:0x806587af27feb51da0f90922caffab1155c409a7"
+    ]
+  },
+  "0xd8369b1a3f92f224868efde16cfd2925720974dd": {
+    "chain": "ethereum",
+    "evidence_tokens": [
+      "ethereum:PQC:0x806587af27feb51da0f90922caffab1155c409a7"
+    ]
+  },
+  "0xa5e924b652a3973e1789e9fd32fbd9677b3422e2": {
+    "chain": "ethereum",
+    "evidence_tokens": [
+      "ethereum:PQC:0x806587af27feb51da0f90922caffab1155c409a7"
+    ]
+  },
+  "0x4f1220f105bb851b3b2177620ae0d709d534ea03": {
+    "chain": "ethereum",
+    "evidence_tokens": [
+      "ethereum:PQC:0x806587af27feb51da0f90922caffab1155c409a7"
     ]
   }
 }
