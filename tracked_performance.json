@@ -1,57 +1,5 @@
 {
   "active": {
-    "solana:5bS5kJJZtThFbMiLDeM8SX2LT6ZkNTcHXDCY6CcGjD9N": {
-      "symbol": "XV",
-      "chain": "solana",
-      "pool_address": "5bS5kJJZtThFbMiLDeM8SX2LT6ZkNTcHXDCY6CcGjD9N",
-      "first_seen_at": "2026-11-22T10:06:30.586625+00:00",
-      "entry_price_usd": 6.25569027165725e-05,
-      "entry_market_cap_usd": 62634.30168,
-      "entry_liquidity_usd": 22268.7192,
-      "last_checked_at": "2026-12-06T04:11:11.306796+00:00",
-      "current_price_usd": 8.22358336244143e-06,
-      "current_market_cap_usd": 8223.583362,
-      "current_liquidity_usd": 7759.457,
-      "current_multiple": 0.131,
-      "ath_price_usd": 6.25569027165725e-05,
-      "ath_multiple": 1.0,
-      "ath_at": "2026-11-22T10:06:30.586625+00:00",
-      "milestones_hit": [],
-      "status_note": null,
-      "dex_url": "https://www.geckoterminal.com/solana/pools/5bS5kJJZtThFbMiLDeM8SX2LT6ZkNTcHXDCY6CcGjD9N",
-      "multiple_history": [
-        0.265,
-        0.263,
-        0.246,
-        0.382,
-        0.364,
-        0.403,
-        0.37,
-        0.322,
-        0.27,
-        0.252,
-        0.23,
-        0.225,
-        0.242,
-        0.226,
-        0.234,
-        0.199,
-        0.176,
-        0.16,
-        0.159,
-        0.192,
-        0.191,
-        0.16,
-        0.163,
-        0.165,
-        0.15,
-        0.155,
-        0.155,
-        0.126,
-        0.129,
-        0.131
-      ]
-    },
     "solana:3peugE6Fm4fpaVvrV2KBFN3nvLbCGEhGoUXDDxAHuscR": {
       "symbol": "SIDOOR",
       "chain": "solana",
@@ -73,7 +21,7 @@
         3,
         5
       ],
-      "status_note": null,
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
       "dex_url": "https://www.geckoterminal.com/solana/pools/3peugE6Fm4fpaVvrV2KBFN3nvLbCGEhGoUXDDxAHuscR",
       "multiple_history": [
         1.55,
@@ -116,7 +64,7 @@
       "entry_price_usd": 1.003088169528e-06,
       "entry_market_cap_usd": 50154.4085,
       "entry_liquidity_usd": 49525.9663,
-      "last_checked_at": "2026-12-05T23:28:49.627587+00:00",
+      "last_checked_at": "2026-12-06T13:28:38.290450+00:00",
       "current_price_usd": 4.062235433e-10,
       "current_market_cap_usd": 20.311177165,
       "current_liquidity_usd": 0.008978233538,
@@ -125,7 +73,7 @@
       "ath_multiple": 1.0,
       "ath_at": "2026-11-23T03:43:09.158461+00:00",
       "milestones_hit": [],
-      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
+      "status_note": "Liquidity anjlok >90% dari titik awal - kemungkinan rug/ditinggal",
       "dex_url": "https://www.geckoterminal.com/eth/pools/0xf4f8f29bd3f4473939534061ff1524bffd395be2",
       "multiple_history": [
         0.0,
@@ -168,7 +116,7 @@
       "entry_price_usd": 0.000280845752782156,
       "entry_market_cap_usd": 292608.9702,
       "entry_liquidity_usd": 44140.8986,
-      "last_checked_at": "2026-12-05T23:28:49.627587+00:00",
+      "last_checked_at": "2026-12-06T13:28:38.290450+00:00",
       "current_price_usd": 1.917594721e-06,
       "current_market_cap_usd": 1917.594721,
       "current_liquidity_usd": 1924.7012,
@@ -182,11 +130,11 @@
         5,
         10
       ],
-      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
+      "status_note": "Liquidity anjlok >90% dari titik awal - kemungkinan rug/ditinggal",
       "dex_url": "https://www.geckoterminal.com/eth/pools/0x308401e90d3127aee4eb844b2b81e80b17d19912f2b6a2a5a26ee0bac521a2b5",
       "multiple_history": [
-        13.873,
         6.572,
+        0.007,
         0.007,
         0.007,
         0.007,
@@ -237,7 +185,7 @@
         2,
         3
       ],
-      "status_note": null,
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
       "dex_url": "https://www.geckoterminal.com/solana/pools/FnHWfV49ywCtGCDTyf34AVN8BiXxcgXUKqLctkrkP1gQ",
       "multiple_history": [
         0.966,
@@ -289,7 +237,7 @@
       "ath_multiple": 1.017,
       "ath_at": "2026-11-24T10:58:25.940400+00:00",
       "milestones_hit": [],
-      "status_note": "Liquidity anjlok >90% dari titik awal - kemungkinan rug/ditinggal",
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
       "dex_url": "https://www.geckoterminal.com/solana/pools/DqpqkbBQr3wMTy5rYjoq3NZrrZWbh7H9x2GJ7oSN9mHH",
       "multiple_history": [
         1.017,
@@ -341,7 +289,7 @@
       "ath_multiple": 1.01,
       "ath_at": "2026-11-25T14:19:13.955635+00:00",
       "milestones_hit": [],
-      "status_note": null,
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
       "dex_url": "https://www.geckoterminal.com/solana/pools/Ak4wr2ueEAJMqZSEcGPMX9EhCrwWRngP8CskvdEh1e6H",
       "multiple_history": [
         1.0,
@@ -391,7 +339,7 @@
       "ath_multiple": 1.0,
       "ath_at": "2026-11-25T14:18:08.376746+00:00",
       "milestones_hit": [],
-      "status_note": null,
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
       "dex_url": "https://www.geckoterminal.com/solana/pools/4s1epXdedd7TY1UtJ7frou3saSxuG98os7HcPtNEu8WH",
       "multiple_history": [
         1.0,
@@ -441,7 +389,7 @@
       "ath_multiple": 1.0,
       "ath_at": "2026-11-26T15:10:20.564906+00:00",
       "milestones_hit": [],
-      "status_note": null,
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
       "dex_url": "https://www.geckoterminal.com/solana/pools/9sBikgSUu5U3q1JbFwdkWJ4Kb3q7kjEujoo4gd5vYumg",
       "multiple_history": [
         1.0,
@@ -479,16 +427,16 @@
       "entry_price_usd": 2.93352578990129e-05,
       "entry_market_cap_usd": 29335.2579,
       "entry_liquidity_usd": 13893.162,
-      "last_checked_at": "2026-12-05T23:28:49.627587+00:00",
-      "current_price_usd": 2.73216545793157e-06,
-      "current_market_cap_usd": 2732.165458,
-      "current_liquidity_usd": 3751.8411,
-      "current_multiple": 0.093,
+      "last_checked_at": "2026-12-06T13:28:38.290450+00:00",
+      "current_price_usd": 3.12382641787282e-06,
+      "current_market_cap_usd": 3123.826418,
+      "current_liquidity_usd": 4210.5382,
+      "current_multiple": 0.106,
       "ath_price_usd": 2.93352578990129e-05,
       "ath_multiple": 1.0,
       "ath_at": "2026-11-26T23:50:02.425306+00:00",
       "milestones_hit": [],
-      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
+      "status_note": null,
       "dex_url": "https://www.geckoterminal.com/eth/pools/0xa9408efda5f2ab1299d4945a0ebda7ea6c41933e",
       "multiple_history": [
         1.0,
@@ -513,7 +461,8 @@
         0.104,
         0.096,
         0.096,
-        0.093
+        0.093,
+        0.106
       ]
     },
     "solana:qkiYfkcm2QGfpNbEpuXvA5wiXq4F6ZdUWnZk2Y19cym": {
@@ -533,7 +482,7 @@
       "ath_multiple": 1.0,
       "ath_at": "2026-11-27T06:21:30.242781+00:00",
       "milestones_hit": [],
-      "status_note": null,
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
       "dex_url": "https://www.geckoterminal.com/solana/pools/qkiYfkcm2QGfpNbEpuXvA5wiXq4F6ZdUWnZk2Y19cym",
       "multiple_history": [
         1.0,
@@ -569,16 +518,16 @@
       "entry_price_usd": 0.000371465736336256,
       "entry_market_cap_usd": 371465.7363,
       "entry_liquidity_usd": 48479.9469,
-      "last_checked_at": "2026-12-05T23:28:49.627587+00:00",
-      "current_price_usd": 0.000113149663938949,
-      "current_market_cap_usd": 112079.8561,
-      "current_liquidity_usd": 25440.5283,
-      "current_multiple": 0.305,
+      "last_checked_at": "2026-12-06T13:28:38.290450+00:00",
+      "current_price_usd": 0.000134555450751408,
+      "current_market_cap_usd": 134555.4508,
+      "current_liquidity_usd": 28798.8516,
+      "current_multiple": 0.362,
       "ath_price_usd": 0.000450737105773613,
       "ath_multiple": 1.213,
       "ath_at": "2026-11-29T20:46:22.113007+00:00",
       "milestones_hit": [],
-      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
+      "status_note": null,
       "dex_url": "https://www.geckoterminal.com/eth/pools/0xe898877656f0579ffc4cafd335134a38e8e270e4",
       "multiple_history": [
         1.0,
@@ -602,7 +551,8 @@
         0.376,
         0.337,
         0.266,
-        0.305
+        0.305,
+        0.362
       ]
     },
     "ethereum:0x66023c99b094aefb60152c2d6490ca8ebadc224bde5847042c3b9f1a15cf0382": {
@@ -613,16 +563,16 @@
       "entry_price_usd": 0.00133073976116969,
       "entry_market_cap_usd": 300401.809664,
       "entry_liquidity_usd": 146453.9034,
-      "last_checked_at": "2026-12-05T23:28:49.627587+00:00",
-      "current_price_usd": 0.0011326532513825,
-      "current_market_cap_usd": 289959.232256,
-      "current_liquidity_usd": 130158.3801,
-      "current_multiple": 0.851,
+      "last_checked_at": "2026-12-06T13:28:38.290450+00:00",
+      "current_price_usd": 0.00130616561296127,
+      "current_market_cap_usd": 334378.396928,
+      "current_liquidity_usd": 146092.2314,
+      "current_multiple": 0.982,
       "ath_price_usd": 0.00237161840643003,
       "ath_multiple": 1.782,
       "ath_at": "2026-12-03T17:26:43.144586+00:00",
       "milestones_hit": [],
-      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
+      "status_note": null,
       "dex_url": "https://www.geckoterminal.com/eth/pools/0x66023c99b094aefb60152c2d6490ca8ebadc224bde5847042c3b9f1a15cf0382",
       "multiple_history": [
         1.0,
@@ -645,7 +595,8 @@
         1.087,
         1.215,
         0.858,
-        0.851
+        0.851,
+        0.982
       ]
     },
     "solana:GKoXmesnHAitjcfWhESsrGub2uq2CtpPGunhT6XcrVw": {
@@ -665,7 +616,7 @@
       "ath_multiple": 1.038,
       "ath_at": "2026-11-28T00:21:22.036474+00:00",
       "milestones_hit": [],
-      "status_note": null,
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
       "dex_url": "https://www.geckoterminal.com/solana/pools/GKoXmesnHAitjcfWhESsrGub2uq2CtpPGunhT6XcrVw",
       "multiple_history": [
         1.0,
@@ -708,7 +659,7 @@
       "ath_multiple": 1.0,
       "ath_at": "2026-11-28T08:14:30.218601+00:00",
       "milestones_hit": [],
-      "status_note": null,
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
       "dex_url": "https://www.geckoterminal.com/solana/pools/7zZfTaWgKSSbPy3FBHAkCipJeLF7hwL3oL6FCTZeMmzD",
       "multiple_history": [
         1.0,
@@ -752,7 +703,7 @@
       "milestones_hit": [
         2
       ],
-      "status_note": null,
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
       "dex_url": "https://www.geckoterminal.com/solana/pools/6h2yPTQ4CaXcUjMYr6B6MkDmLqTzuLkZuh25aT4thrbZ",
       "multiple_history": [
         1.0,
@@ -794,7 +745,7 @@
       "ath_multiple": 1.008,
       "ath_at": "2026-11-28T08:15:47.012879+00:00",
       "milestones_hit": [],
-      "status_note": null,
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
       "dex_url": "https://www.geckoterminal.com/solana/pools/HJ4AFisW1oo8HVmyXL2QjjnAv4Y25NThse2LcpCreqtu",
       "multiple_history": [
         1.0,
@@ -836,7 +787,7 @@
       "ath_multiple": 1.385,
       "ath_at": "2026-12-02T15:16:03.841197+00:00",
       "milestones_hit": [],
-      "status_note": null,
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
       "dex_url": "https://www.geckoterminal.com/solana/pools/AAj4HAUdP5nVRVVDBfABpT36ej3CJmTWzCivzsD34PBd",
       "multiple_history": [
         1.0,
@@ -876,7 +827,7 @@
       "ath_multiple": 1.0,
       "ath_at": "2026-11-29T03:17:13.231562+00:00",
       "milestones_hit": [],
-      "status_note": null,
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
       "dex_url": "https://www.geckoterminal.com/solana/pools/FZsPseBWGkQemi36frSk6iyQKS56sqfK8jDdsb9yxAZ2",
       "multiple_history": [
         1.0,
@@ -915,7 +866,7 @@
       "ath_multiple": 1.0,
       "ath_at": "2026-11-29T12:20:01.469217+00:00",
       "milestones_hit": [],
-      "status_note": null,
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
       "dex_url": "https://www.geckoterminal.com/solana/pools/9WfmV3iJGQRCm7cPGqC4dqvBTEqyydqy7SFKpKakkDNv",
       "multiple_history": [
         1.0,
@@ -955,7 +906,7 @@
       "milestones_hit": [
         2
       ],
-      "status_note": null,
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
       "dex_url": "https://www.geckoterminal.com/solana/pools/14DejFkUPjarfbKZvj6KJzpSLH2xxir8kyg6g2zn59R9",
       "multiple_history": [
         1.0,
@@ -992,7 +943,7 @@
       "ath_multiple": 1.0,
       "ath_at": "2026-11-30T12:00:15.753975+00:00",
       "milestones_hit": [],
-      "status_note": null,
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
       "dex_url": "https://www.geckoterminal.com/solana/pools/APaCfmgwzyFWtbykfWLC28FgHxkzFHt54LVucTBkKTac",
       "multiple_history": [
         1.0,
@@ -1027,7 +978,7 @@
       "ath_multiple": 1.0,
       "ath_at": "2026-11-30T12:00:15.776577+00:00",
       "milestones_hit": [],
-      "status_note": null,
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
       "dex_url": "https://www.geckoterminal.com/solana/pools/BEkAQKhTwmozKZcswjDmpq7eg1Gk4hm3nfoH6XgPHAPb",
       "multiple_history": [
         1.0,
@@ -1062,7 +1013,7 @@
       "ath_multiple": 1.0,
       "ath_at": "2026-12-01T01:46:48.795533+00:00",
       "milestones_hit": [],
-      "status_note": null,
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
       "dex_url": "https://www.geckoterminal.com/solana/pools/tMoxwiLyD19iefezqDqct9K6HJDgkXaFpVgDb6tv9b2",
       "multiple_history": [
         1.0,
@@ -1096,7 +1047,7 @@
       "ath_multiple": 1.0,
       "ath_at": "2026-12-01T01:46:48.823967+00:00",
       "milestones_hit": [],
-      "status_note": null,
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
       "dex_url": "https://www.geckoterminal.com/solana/pools/GDbZQt72uqyk4kDGzVm4oifs9anQzah7zXnqoYxtJZ23",
       "multiple_history": [
         1.0,
@@ -1130,7 +1081,7 @@
       "ath_multiple": 1.02,
       "ath_at": "2026-12-01T01:47:45.412927+00:00",
       "milestones_hit": [],
-      "status_note": null,
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
       "dex_url": "https://www.geckoterminal.com/solana/pools/FA2wage4WKTwYgtPmkaxsegNYze7Anje4bYzZLHyMTkA",
       "multiple_history": [
         1.0,
@@ -1164,7 +1115,7 @@
       "ath_multiple": 1.0,
       "ath_at": "2026-12-01T18:29:23.784253+00:00",
       "milestones_hit": [],
-      "status_note": null,
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
       "dex_url": "https://www.geckoterminal.com/solana/pools/D4vs4bTfSRRPaew5uLSkxbsgSTxYqkGRJiokfNMwSHKt",
       "multiple_history": [
         1.0,
@@ -1197,7 +1148,7 @@
       "ath_multiple": 1.119,
       "ath_at": "2026-12-03T17:26:43.144586+00:00",
       "milestones_hit": [],
-      "status_note": null,
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
       "dex_url": "https://www.geckoterminal.com/solana/pools/uGJxymSRLaYrFMk2PKM4x9Q2oCFmYt3cKaQDvtcjwBU",
       "multiple_history": [
         1.0,
@@ -1228,7 +1179,7 @@
       "ath_multiple": 1.0,
       "ath_at": "2026-12-03T17:25:08.598799+00:00",
       "milestones_hit": [],
-      "status_note": null,
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
       "dex_url": "https://www.geckoterminal.com/solana/pools/3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391",
       "multiple_history": [
         1.0,
@@ -1259,7 +1210,7 @@
       "ath_multiple": 1.048,
       "ath_at": "2026-12-03T17:26:43.144586+00:00",
       "milestones_hit": [],
-      "status_note": null,
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
       "dex_url": "https://www.geckoterminal.com/solana/pools/ryQsNtFKjnEowjJvyBbBzpW79NzCizgpB98byEhHPEm",
       "multiple_history": [
         1.0,
@@ -1290,7 +1241,7 @@
       "ath_multiple": 1.395,
       "ath_at": "2026-12-04T18:02:08.570994+00:00",
       "milestones_hit": [],
-      "status_note": null,
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
       "dex_url": "https://www.geckoterminal.com/solana/pools/DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
       "multiple_history": [
         1.0,
@@ -1321,7 +1272,7 @@
       "ath_multiple": 1.0,
       "ath_at": "2026-12-04T09:14:24.395842+00:00",
       "milestones_hit": [],
-      "status_note": null,
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
       "dex_url": "https://www.geckoterminal.com/solana/pools/2EMkvytHzY1ixK3A2WFqzpQQjPVz9CV8EwbpixoYADiW",
       "multiple_history": [
         1.0,
@@ -1351,7 +1302,7 @@
       "ath_multiple": 1.018,
       "ath_at": "2026-12-04T09:15:50.106943+00:00",
       "milestones_hit": [],
-      "status_note": null,
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
       "dex_url": "https://www.geckoterminal.com/solana/pools/EsghL3sRhB8GjgjPV2Jv5hfmYjY5VskBR6s9Kf1pkLmR",
       "multiple_history": [
         1.0,
@@ -1381,7 +1332,7 @@
       "ath_multiple": 1.0,
       "ath_at": "2026-12-04T09:14:24.452672+00:00",
       "milestones_hit": [],
-      "status_note": null,
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
       "dex_url": "https://www.geckoterminal.com/solana/pools/8P3j8nWHiiHN1dNM1fj4qEzET9WbjXDHDgN6z6qnWvEP",
       "multiple_history": [
         1.0,
@@ -1402,11 +1353,11 @@
       "entry_price_usd": 4.45552077226734e-05,
       "entry_market_cap_usd": 45023.17822,
       "entry_liquidity_usd": 15137.5587,
-      "last_checked_at": "2026-12-05T23:28:49.627587+00:00",
-      "current_price_usd": 1.34908711546633e-06,
-      "current_market_cap_usd": 1349.087115,
-      "current_liquidity_usd": 1338.5886,
-      "current_multiple": 0.03,
+      "last_checked_at": "2026-12-06T13:28:38.290450+00:00",
+      "current_price_usd": 1.36915071427948e-06,
+      "current_market_cap_usd": 1369.150714,
+      "current_liquidity_usd": 1443.6533,
+      "current_multiple": 0.031,
       "ath_price_usd": 0.00184904716925706,
       "ath_multiple": 41.5,
       "ath_at": "2026-12-04T18:02:08.570994+00:00",
@@ -1417,7 +1368,7 @@
         10,
         20
       ],
-      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
+      "status_note": "Liquidity anjlok >90% dari titik awal - kemungkinan rug/ditinggal",
       "dex_url": "https://www.geckoterminal.com/eth/pools/0x1288626e9c03d509c0b3608ff21cb5326a53015217a985371f8ab202aeafa017",
       "multiple_history": [
         1.0,
@@ -1426,7 +1377,8 @@
         32.065,
         0.056,
         0.056,
-        0.03
+        0.03,
+        0.031
       ]
     },
     "solana:8J8PNi7n269rFdxzyWzKDqgdT24tfrz38LBU38okTwWQ": {
@@ -1446,7 +1398,7 @@
       "ath_multiple": 1.0,
       "ath_at": "2026-12-05T00:55:12.879902+00:00",
       "milestones_hit": [],
-      "status_note": null,
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
       "dex_url": "https://www.geckoterminal.com/solana/pools/8J8PNi7n269rFdxzyWzKDqgdT24tfrz38LBU38okTwWQ",
       "multiple_history": [
         1.0,
@@ -1465,11 +1417,11 @@
       "entry_price_usd": 0.0003459217084461198,
       "entry_market_cap_usd": 350794.5105,
       "entry_liquidity_usd": 46774.4126,
-      "last_checked_at": "2026-12-06T04:11:11.306796+00:00",
-      "current_price_usd": 0.00030505087946182234,
-      "current_market_cap_usd": 304497.9418,
-      "current_liquidity_usd": 44464.72,
-      "current_multiple": 0.882,
+      "last_checked_at": "2026-12-06T13:28:38.290450+00:00",
+      "current_price_usd": 0.00022515548184670468,
+      "current_market_cap_usd": 225155.4818,
+      "current_liquidity_usd": 38652.7084,
+      "current_multiple": 0.651,
       "ath_price_usd": 0.0003459217084461198,
       "ath_multiple": 1.0,
       "ath_at": "2026-12-05T17:30:57.412622+00:00",
@@ -1480,7 +1432,8 @@
         1.0,
         0.968,
         0.702,
-        0.882
+        0.882,
+        0.651
       ]
     },
     "solana:2kL8RRToQjbs1n4oWzELA7G359Fmq4ADiMBrnzA8v8vj": {
@@ -1491,11 +1444,11 @@
       "entry_price_usd": 0.000199343245071328,
       "entry_market_cap_usd": 197991.7793,
       "entry_liquidity_usd": 27569.5779,
-      "last_checked_at": "2026-12-06T04:11:11.306796+00:00",
-      "current_price_usd": 0.00019272344406412648,
-      "current_market_cap_usd": 194032.7691,
-      "current_liquidity_usd": 28406.7913,
-      "current_multiple": 0.967,
+      "last_checked_at": "2026-12-06T13:28:38.290450+00:00",
+      "current_price_usd": 0.00017194092094753452,
+      "current_market_cap_usd": 171940.9209,
+      "current_liquidity_usd": 27513.9362,
+      "current_multiple": 0.863,
       "ath_price_usd": 0.000199343245071328,
       "ath_multiple": 1.0,
       "ath_at": "2026-12-05T23:27:52.720870+00:00",
@@ -1505,7 +1458,8 @@
       "multiple_history": [
         1.0,
         0.681,
-        0.967
+        0.967,
+        0.863
       ]
     },
     "solana:2RSfpku7fRSoB964TsJWNXm3zc1NS89UmNXK6DQETahr": {
@@ -1516,11 +1470,11 @@
       "entry_price_usd": 0.00026270839670462873,
       "entry_market_cap_usd": 262044.2957511,
       "entry_liquidity_usd": 33597.7905,
-      "last_checked_at": "2026-12-06T04:11:11.306796+00:00",
-      "current_price_usd": 1.4844616608573602e-06,
-      "current_market_cap_usd": 1481.1665030744,
-      "current_liquidity_usd": 1675.3582,
-      "current_multiple": 0.006,
+      "last_checked_at": "2026-12-06T13:28:38.290450+00:00",
+      "current_price_usd": 2.3561265356907177e-06,
+      "current_market_cap_usd": 2350.8964857853,
+      "current_liquidity_usd": 2353.6813,
+      "current_multiple": 0.009,
       "ath_price_usd": 0.00026270839670462873,
       "ath_multiple": 1.0,
       "ath_at": "2026-12-05T23:27:52.743243+00:00",
@@ -1530,7 +1484,8 @@
       "multiple_history": [
         1.0,
         0.992,
-        0.006
+        0.006,
+        0.009
       ]
     },
     "ethereum:0x15cc88891168782d37c291c0f57161d071f29bdd225d527c82b3a8772b4ae0b8": {
@@ -1541,20 +1496,26 @@
       "entry_price_usd": 0.000439316254957724,
       "entry_market_cap_usd": 429796.6517,
       "entry_liquidity_usd": 45603.3861,
-      "last_checked_at": "2026-12-05T23:28:49.627587+00:00",
-      "current_price_usd": 0.000441036149580547,
-      "current_market_cap_usd": 454732.335,
-      "current_liquidity_usd": 47600.7081,
-      "current_multiple": 1.004,
-      "ath_price_usd": 0.000441036149580547,
-      "ath_multiple": 1.004,
-      "ath_at": "2026-12-05T23:28:49.627587+00:00",
-      "milestones_hit": [],
-      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
+      "last_checked_at": "2026-12-06T13:28:38.290450+00:00",
+      "current_price_usd": 0.00755369960493958,
+      "current_market_cap_usd": 7553699.605,
+      "current_liquidity_usd": 206235.0768,
+      "current_multiple": 17.194,
+      "ath_price_usd": 0.00755369960493958,
+      "ath_multiple": 17.194,
+      "ath_at": "2026-12-06T13:28:38.290450+00:00",
+      "milestones_hit": [
+        2,
+        3,
+        5,
+        10
+      ],
+      "status_note": null,
       "dex_url": "https://www.geckoterminal.com/eth/pools/0x15cc88891168782d37c291c0f57161d071f29bdd225d527c82b3a8772b4ae0b8",
       "multiple_history": [
         1.0,
-        1.004
+        1.004,
+        17.194
       ]
     }
   },
@@ -19406,6 +19367,61 @@
       "final_multiple": 0.055,
       "archived_reason": "expired_not_found",
       "archived_at": "2026-12-06T04:12:21.890690+00:00"
+    },
+    "solana:5bS5kJJZtThFbMiLDeM8SX2LT6ZkNTcHXDCY6CcGjD9N": {
+      "symbol": "XV",
+      "chain": "solana",
+      "pool_address": "5bS5kJJZtThFbMiLDeM8SX2LT6ZkNTcHXDCY6CcGjD9N",
+      "first_seen_at": "2026-11-22T10:06:30.586625+00:00",
+      "entry_price_usd": 6.25569027165725e-05,
+      "entry_market_cap_usd": 62634.30168,
+      "entry_liquidity_usd": 22268.7192,
+      "last_checked_at": "2026-12-06T04:11:11.306796+00:00",
+      "current_price_usd": 8.22358336244143e-06,
+      "current_market_cap_usd": 8223.583362,
+      "current_liquidity_usd": 7759.457,
+      "current_multiple": 0.131,
+      "ath_price_usd": 6.25569027165725e-05,
+      "ath_multiple": 1.0,
+      "ath_at": "2026-11-22T10:06:30.586625+00:00",
+      "milestones_hit": [],
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
+      "dex_url": "https://www.geckoterminal.com/solana/pools/5bS5kJJZtThFbMiLDeM8SX2LT6ZkNTcHXDCY6CcGjD9N",
+      "multiple_history": [
+        0.265,
+        0.263,
+        0.246,
+        0.382,
+        0.364,
+        0.403,
+        0.37,
+        0.322,
+        0.27,
+        0.252,
+        0.23,
+        0.225,
+        0.242,
+        0.226,
+        0.234,
+        0.199,
+        0.176,
+        0.16,
+        0.159,
+        0.192,
+        0.191,
+        0.16,
+        0.163,
+        0.165,
+        0.15,
+        0.155,
+        0.155,
+        0.126,
+        0.129,
+        0.131
+      ],
+      "final_multiple": 0.131,
+      "archived_reason": "expired_not_found",
+      "archived_at": "2026-12-06T13:29:36.423518+00:00"
     }
   }
 }
