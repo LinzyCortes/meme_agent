@@ -2721,13 +2721,15 @@
   "0x54a09f9fa5487088722bb92eadb0d65307466164": {
     "chain": "ethereum",
     "evidence_tokens": [
-      "ethereum:SEPE:0x812fe8d152284e2fca54329c802ecad475d5daa3"
+      "ethereum:SEPE:0x812fe8d152284e2fca54329c802ecad475d5daa3",
+      "ethereum:QPEPE:0x5e87a330bd328c18392c8466bc27c53d8b2accf7"
     ]
   },
   "0xac55be3d8e29dd1b3b90cd0652c5eb509b364c52": {
     "chain": "ethereum",
     "evidence_tokens": [
-      "ethereum:SEPE:0x812fe8d152284e2fca54329c802ecad475d5daa3"
+      "ethereum:SEPE:0x812fe8d152284e2fca54329c802ecad475d5daa3",
+      "ethereum:QPEPE:0x5e87a330bd328c18392c8466bc27c53d8b2accf7"
     ]
   },
   "0x9eb0c6167ff189ed86959fac9345e2b656f1a7e8": {
@@ -2740,6 +2742,24 @@
     "chain": "ethereum",
     "evidence_tokens": [
       "ethereum:SEPE:0x812fe8d152284e2fca54329c802ecad475d5daa3"
+    ]
+  },
+  "0x694544f589ca9aaeb901819668d1168b9d48a87d": {
+    "chain": "ethereum",
+    "evidence_tokens": [
+      "ethereum:QPEPE:0x5e87a330bd328c18392c8466bc27c53d8b2accf7"
+    ]
+  },
+  "0x7b642c24b2f92cc80f4261f816297b672688732a": {
+    "chain": "ethereum",
+    "evidence_tokens": [
+      "ethereum:QPEPE:0x5e87a330bd328c18392c8466bc27c53d8b2accf7"
+    ]
+  },
+  "0x115e342cf845c70cf063abe0cb545f7956e83de8": {
+    "chain": "ethereum",
+    "evidence_tokens": [
+      "ethereum:QPEPE:0x5e87a330bd328c18392c8466bc27c53d8b2accf7"
     ]
   }
 }

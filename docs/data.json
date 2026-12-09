@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T09:13:41.545871+00:00",
+  "last_updated": "2026-12-09T20:11:15.673414+00:00",
   "wallet_activity": [
     {
       "label": "Smart Money (auto, 8x)",
@@ -2900,6 +2900,24 @@
       "evidence_tokens": [
         "ethereum:PQC:0x806587af27feb51da0f90922caffab1155c409a7",
         "ethereum:\u5c71\u6d77\u575e:0x3da0f6c961015190c388a2765e4d65a85277322b"
+      ]
+    },
+    {
+      "address": "0x54a09f9fa5487088722bb92eadb0d65307466164",
+      "chain": "ethereum",
+      "appearances": 2,
+      "evidence_tokens": [
+        "ethereum:SEPE:0x812fe8d152284e2fca54329c802ecad475d5daa3",
+        "ethereum:QPEPE:0x5e87a330bd328c18392c8466bc27c53d8b2accf7"
+      ]
+    },
+    {
+      "address": "0xac55be3d8e29dd1b3b90cd0652c5eb509b364c52",
+      "chain": "ethereum",
+      "appearances": 2,
+      "evidence_tokens": [
+        "ethereum:SEPE:0x812fe8d152284e2fca54329c802ecad475d5daa3",
+        "ethereum:QPEPE:0x5e87a330bd328c18392c8466bc27c53d8b2accf7"
       ]
     }
   ],
