@@ -1,408 +1,419 @@
 {
-  "last_updated": "2026-12-09T20:11:15.673414+00:00",
+  "last_updated": "2026-12-10T00:08:52.918094+00:00",
   "wallet_activity": [
     {
-      "label": "Smart Money (auto, 8x)",
+      "label": "Smart Money (auto, 2x)",
       "chain": "ethereum",
-      "address": "0x1af34b3c841f30c250c2e374a7c17eaed6c307d9",
-      "summary": "BUY/IN 7931084083716.9678 eXRD (2026-12-09 03:49 UTC)",
-      "tx_url": "https://etherscan.io/tx/0xba459252554079073fe40b4c94d91265fd99731aad0315a15d6145dbbaea9f5f",
-      "_logged_at": "2026-12-09T09:11:58.283610+00:00"
-    },
-    {
-      "label": "Smart Money (auto, 8x)",
-      "chain": "ethereum",
-      "address": "0x1af34b3c841f30c250c2e374a7c17eaed6c307d9",
-      "summary": "BUY/IN 22333570125680.6992 RPL (2026-12-09 03:50 UTC)",
-      "tx_url": "https://etherscan.io/tx/0xd31b96ffb50611c6786b2b694577b9b2ba406fe9852791b6fc3ba16cee222a9c",
-      "_logged_at": "2026-12-09T09:11:57.766022+00:00"
-    },
-    {
-      "label": "Smart Money (auto, 8x)",
-      "chain": "ethereum",
-      "address": "0x1af34b3c841f30c250c2e374a7c17eaed6c307d9",
-      "summary": "BUY/IN 9846519274702.8848 RPL (2026-12-09 03:51 UTC)",
-      "tx_url": "https://etherscan.io/tx/0x7f1222906fe00ff577dafc59f79ae734e4df7b9f40ffcc8875b4b1e61e67215f",
-      "_logged_at": "2026-12-09T09:11:57.256042+00:00"
-    },
-    {
-      "label": "Smart Money (auto, 8x)",
-      "chain": "ethereum",
-      "address": "0x1af34b3c841f30c250c2e374a7c17eaed6c307d9",
-      "summary": "BUY/IN 3574916631868.0444 eXRD (2026-12-09 03:52 UTC)",
-      "tx_url": "https://etherscan.io/tx/0xb9675bb4b038883de43a0f3c36840382272a43099708bde01dacde2dfa1b93c6",
-      "_logged_at": "2026-12-09T09:11:56.736447+00:00"
-    },
-    {
-      "label": "Smart Money (auto, 8x)",
-      "chain": "ethereum",
-      "address": "0x1af34b3c841f30c250c2e374a7c17eaed6c307d9",
-      "summary": "BUY/IN 11901263874303.6504 eXRD (2026-12-09 03:53 UTC)",
-      "tx_url": "https://etherscan.io/tx/0x0c5c719bba7bee0b91cb968dd303515dc7129514badb8d1398c8f8db17206689",
-      "_logged_at": "2026-12-09T09:11:56.225732+00:00"
-    },
-    {
-      "label": "Smart Money (auto, 8x)",
-      "chain": "ethereum",
-      "address": "0x1af34b3c841f30c250c2e374a7c17eaed6c307d9",
-      "summary": "BUY/IN 12682467820992.5254 RPL (2026-12-09 03:53 UTC)",
-      "tx_url": "https://etherscan.io/tx/0xe2215c7ec39d0ba4f2ae99ebbb81b3970e1bd20a4fcb6ca1956302bb43a299ab",
-      "_logged_at": "2026-12-09T09:11:55.705126+00:00"
-    },
-    {
-      "label": "Smart Money (auto, 8x)",
-      "chain": "ethereum",
-      "address": "0x1af34b3c841f30c250c2e374a7c17eaed6c307d9",
-      "summary": "BUY/IN 10143399472503.4922 RPL (2026-12-09 03:53 UTC)",
-      "tx_url": "https://etherscan.io/tx/0xe84f2819c1c173a3308e9707bb7ea4e71cb1916d7e6de9646cd76633a092ffbf",
-      "_logged_at": "2026-12-09T09:11:55.179479+00:00"
-    },
-    {
-      "label": "Smart Money (auto, 8x)",
-      "chain": "ethereum",
-      "address": "0x1af34b3c841f30c250c2e374a7c17eaed6c307d9",
-      "summary": "BUY/IN 4464547810471.0732 RPL (2026-12-09 03:56 UTC)",
-      "tx_url": "https://etherscan.io/tx/0x48ef27c2ba7c99384a2aef6bfa1bd0873462d63258d786e55696ef2186f36820",
-      "_logged_at": "2026-12-09T09:11:54.664296+00:00"
-    },
-    {
-      "label": "Smart Money (auto, 8x)",
-      "chain": "ethereum",
-      "address": "0x1af34b3c841f30c250c2e374a7c17eaed6c307d9",
-      "summary": "BUY/IN 12611160954001.2656 RPL (2026-12-09 03:58 UTC)",
-      "tx_url": "https://etherscan.io/tx/0xb4878064935fd3eedd3abba5e53e677696b7be557f12692df538f87555ed0e6d",
-      "_logged_at": "2026-12-09T09:11:54.154089+00:00"
-    },
-    {
-      "label": "Smart Money (auto, 8x)",
-      "chain": "ethereum",
-      "address": "0x1af34b3c841f30c250c2e374a7c17eaed6c307d9",
-      "summary": "BUY/IN 5809010835839.7744 eXRD (2026-12-09 03:58 UTC)",
-      "tx_url": "https://etherscan.io/tx/0x84be4c4db867f6115a19ea8a082adb21ed684e0f3811375e0f224102b93d1f88",
-      "_logged_at": "2026-12-09T09:11:53.616812+00:00"
-    },
-    {
-      "label": "Smart Money (auto, 8x)",
-      "chain": "ethereum",
-      "address": "0x1af34b3c841f30c250c2e374a7c17eaed6c307d9",
-      "summary": "BUY/IN 3146273756344.6396 RPL (2026-12-09 03:59 UTC)",
-      "tx_url": "https://etherscan.io/tx/0x46581e98cabde49e013e5a651ecb3c2a14463c330050ec144f9e612cefa1b73a",
-      "_logged_at": "2026-12-09T09:11:53.104014+00:00"
-    },
-    {
-      "label": "Smart Money (auto, 8x)",
-      "chain": "ethereum",
-      "address": "0x1af34b3c841f30c250c2e374a7c17eaed6c307d9",
-      "summary": "BUY/IN 3716458906196.2681 RPL (2026-12-09 04:02 UTC)",
-      "tx_url": "https://etherscan.io/tx/0x92ffa66699d17639fc63995824aa95b2cf4f2d2a28f0412c67d4fd2193186c22",
-      "_logged_at": "2026-12-09T09:11:52.581568+00:00"
-    },
-    {
-      "label": "Smart Money (auto, 8x)",
-      "chain": "ethereum",
-      "address": "0x1af34b3c841f30c250c2e374a7c17eaed6c307d9",
-      "summary": "BUY/IN 3844477463773.3813 eXRD (2026-12-09 04:11 UTC)",
-      "tx_url": "https://etherscan.io/tx/0x03d285611a81e5a92a1668552394b9c8ffa104a0716f8664af7be4dee3d3027e",
-      "_logged_at": "2026-12-09T09:11:52.027405+00:00"
-    },
-    {
-      "label": "Smart Money (auto, 8x)",
-      "chain": "ethereum",
-      "address": "0x1af34b3c841f30c250c2e374a7c17eaed6c307d9",
-      "summary": "BUY/IN 5993445568695.5469 eXRD (2026-12-09 04:12 UTC)",
-      "tx_url": "https://etherscan.io/tx/0x82d8775480be2ac706d86ae64dbc8621da4af2315e6bca719eb5847c8acb2177",
-      "_logged_at": "2026-12-09T09:11:51.518245+00:00"
-    },
-    {
-      "label": "Smart Money (auto, 8x)",
-      "chain": "ethereum",
-      "address": "0x1af34b3c841f30c250c2e374a7c17eaed6c307d9",
-      "summary": "BUY/IN 6453745718085.4795 eXRD (2026-12-09 04:14 UTC)",
-      "tx_url": "https://etherscan.io/tx/0x0a287b2dc30d5f9ee11475dd12943bd5effc7bbd03d5afeeab1cf47cce8f6768",
-      "_logged_at": "2026-12-09T09:11:51.003772+00:00"
-    },
-    {
-      "label": "Smart Money (auto, 8x)",
-      "chain": "ethereum",
-      "address": "0x1af34b3c841f30c250c2e374a7c17eaed6c307d9",
-      "summary": "BUY/IN 3507728203620.8384 CTM (2026-12-08 22:24 UTC)",
-      "tx_url": "https://etherscan.io/tx/0x222b3239629c0890161648291ab2586781bc1910bff018212433497d6007a083",
-      "_logged_at": "2026-12-08T23:53:22.904462+00:00"
-    },
-    {
-      "label": "Smart Money (auto, 8x)",
-      "chain": "ethereum",
-      "address": "0x1af34b3c841f30c250c2e374a7c17eaed6c307d9",
-      "summary": "BUY/IN 6016238007432.4727 CTM (2026-12-08 22:46 UTC)",
-      "tx_url": "https://etherscan.io/tx/0x138aedb13bf47c36c8656a192dd3bcf60a51a5e93450b34bc39a480dfd75b50b",
-      "_logged_at": "2026-12-08T23:53:21.264850+00:00"
-    },
-    {
-      "label": "Smart Money (auto, 8x)",
-      "chain": "ethereum",
-      "address": "0x1af34b3c841f30c250c2e374a7c17eaed6c307d9",
-      "summary": "BUY/IN 5438258071278.8916 CTM (2026-12-08 23:24 UTC)",
-      "tx_url": "https://etherscan.io/tx/0xee656736d6d8a5014e1e152dfc309dcf8cff56e645e50dcd15c1bd29896d06c8",
-      "_logged_at": "2026-12-08T23:53:20.733920+00:00"
-    },
-    {
-      "label": "Smart Money (auto, 8x)",
-      "chain": "ethereum",
-      "address": "0x1af34b3c841f30c250c2e374a7c17eaed6c307d9",
-      "summary": "BUY/IN 4011669364700.8613 CTM (2026-12-08 23:30 UTC)",
-      "tx_url": "https://etherscan.io/tx/0xa7d4bbb6af55ab0059b6dec118cc86883d82d96c2f12872b8e23d99dc8a8a40a",
-      "_logged_at": "2026-12-08T23:53:20.225772+00:00"
+      "address": "0xac55be3d8e29dd1b3b90cd0652c5eb509b364c52",
+      "summary": "BUY/IN 7210893.3209 P (2026-12-07 05:17 UTC)",
+      "tx_url": "https://etherscan.io/tx/0xdfae6028d19dd3f06720593190ddfa74646da2dd54fc45cc7e51260bdc219045",
+      "_logged_at": "2026-12-10T00:05:41.818477+00:00"
     },
     {
       "label": "Smart Money (auto, 2x)",
       "chain": "ethereum",
-      "address": "0x3081bbff285b425098cd7022b8215570ae345bc4",
-      "summary": "BUY/IN 731570.4528 SLBD (2026-09-23 22:33 UTC)",
-      "tx_url": "https://etherscan.io/tx/0x209beaf08b1c2406c5a9b49fb310043c125eb2bb2c78296fb239e00857ab5eaf",
-      "_logged_at": "2026-12-08T01:58:20.507049+00:00"
+      "address": "0xac55be3d8e29dd1b3b90cd0652c5eb509b364c52",
+      "summary": "BUY/IN 126381987.9631 ACA (2026-12-07 05:26 UTC)",
+      "tx_url": "https://etherscan.io/tx/0x905c69736a57718ea60a80adb43a8ab6be940d1ceea98de8c5457c744399569a",
+      "_logged_at": "2026-12-10T00:05:41.101931+00:00"
     },
     {
       "label": "Smart Money (auto, 2x)",
       "chain": "ethereum",
-      "address": "0x3081bbff285b425098cd7022b8215570ae345bc4",
-      "summary": "BUY/IN 241666.1415 AWRM (2026-09-23 22:58 UTC)",
-      "tx_url": "https://etherscan.io/tx/0x6c38aae7227e553febe79859cd5443772cbea6e0d91a588563cee00277e82cad",
-      "_logged_at": "2026-12-08T01:58:19.942808+00:00"
+      "address": "0xac55be3d8e29dd1b3b90cd0652c5eb509b364c52",
+      "summary": "SELL/OUT 126381987.9631 ACA (2026-12-07 05:32 UTC)",
+      "tx_url": "https://etherscan.io/tx/0x6904c978e5e08a064f4a0a6282be4cf63891a024c32a1ee5e80223040d65b00f",
+      "_logged_at": "2026-12-10T00:05:40.198326+00:00"
     },
     {
       "label": "Smart Money (auto, 2x)",
       "chain": "ethereum",
-      "address": "0x3081bbff285b425098cd7022b8215570ae345bc4",
-      "summary": "BUY/IN 156666.5439 PEPDO (2026-09-23 23:23 UTC)",
-      "tx_url": "https://etherscan.io/tx/0x5a2f689d38e6dc6ad86eebab0563b7064a3788f4bb708dec721239f995802b84",
-      "_logged_at": "2026-12-08T01:58:19.402193+00:00"
+      "address": "0xac55be3d8e29dd1b3b90cd0652c5eb509b364c52",
+      "summary": "BUY/IN 1000000.0000 PVC (2026-12-07 07:51 UTC)",
+      "tx_url": "https://etherscan.io/tx/0xe6bcbafd8c4dd55c23c6c941ff248929441b5d845d2a155d3d40c1501bc7d928",
+      "_logged_at": "2026-12-10T00:05:39.486513+00:00"
     },
     {
       "label": "Smart Money (auto, 2x)",
       "chain": "ethereum",
-      "address": "0x3081bbff285b425098cd7022b8215570ae345bc4",
-      "summary": "BUY/IN 697948.6243 PTHS (2026-09-23 23:35 UTC)",
-      "tx_url": "https://etherscan.io/tx/0x35be4ddfd5bc02723c162a87e668b394e11bfed5ba66771e0b41cb04a9da72f6",
-      "_logged_at": "2026-12-08T01:58:18.871031+00:00"
+      "address": "0xac55be3d8e29dd1b3b90cd0652c5eb509b364c52",
+      "summary": "BUY/IN 40678858.5126 QUBIT (2026-12-07 19:06 UTC)",
+      "tx_url": "https://etherscan.io/tx/0x79b5f2585a3ecfd92b5451ae41aa93c24d4da24d337cc0275d51dc5fc2a4a513",
+      "_logged_at": "2026-12-10T00:05:38.773223+00:00"
     },
     {
       "label": "Smart Money (auto, 2x)",
       "chain": "ethereum",
-      "address": "0x3081bbff285b425098cd7022b8215570ae345bc4",
-      "summary": "BUY/IN 1580865.7596 \ud83e\ude93GSP (2026-09-24 00:08 UTC)",
-      "tx_url": "https://etherscan.io/tx/0x0740b687a752e6558d35ca12ce61ca24f399d311ef50f34dde854bc231a85c05",
-      "_logged_at": "2026-12-08T01:58:18.346000+00:00"
+      "address": "0xac55be3d8e29dd1b3b90cd0652c5eb509b364c52",
+      "summary": "SELL/OUT 40678858.5126 QUBIT (2026-12-07 19:10 UTC)",
+      "tx_url": "https://etherscan.io/tx/0x56fc3dfc6dd9d6a0470e2b1d596413ad00ba626c021da0924bcb59e8290b8399",
+      "_logged_at": "2026-12-10T00:05:38.069769+00:00"
     },
     {
       "label": "Smart Money (auto, 2x)",
       "chain": "ethereum",
-      "address": "0x3081bbff285b425098cd7022b8215570ae345bc4",
-      "summary": "BUY/IN 2537012.7696 SGSW (2026-09-24 00:30 UTC)",
-      "tx_url": "https://etherscan.io/tx/0xd7ed233a28facc13124cabc88213a3173dfea410d3c850b7c681517c2b648add",
-      "_logged_at": "2026-12-08T01:58:17.795015+00:00"
+      "address": "0xac55be3d8e29dd1b3b90cd0652c5eb509b364c52",
+      "summary": "BUY/IN 2803027.9022 Barreto (2026-12-08 04:32 UTC)",
+      "tx_url": "https://etherscan.io/tx/0xf4d3978fd12662cc1dbd5469daae47e6b7971b6ad0447914cf4c9fe604fce4e7",
+      "_logged_at": "2026-12-10T00:05:37.355686+00:00"
     },
     {
       "label": "Smart Money (auto, 2x)",
       "chain": "ethereum",
-      "address": "0x3081bbff285b425098cd7022b8215570ae345bc4",
-      "summary": "BUY/IN 1679858.1481 MILF (2026-09-24 01:03 UTC)",
-      "tx_url": "https://etherscan.io/tx/0x1ac98b4ac9eac416b3e80502746cd56f5307acb6b411bc46ce371f208d243e24",
-      "_logged_at": "2026-12-08T01:58:17.236045+00:00"
+      "address": "0xac55be3d8e29dd1b3b90cd0652c5eb509b364c52",
+      "summary": "BUY/IN 28460545.0962 MEOWL (2026-12-08 05:13 UTC)",
+      "tx_url": "https://etherscan.io/tx/0xe5e85d41f70e4c7a5c28cec7d49c214c3d0408875d7ee0537384f57091a2d2fd",
+      "_logged_at": "2026-12-10T00:05:36.650250+00:00"
     },
     {
       "label": "Smart Money (auto, 2x)",
       "chain": "ethereum",
-      "address": "0x3081bbff285b425098cd7022b8215570ae345bc4",
-      "summary": "BUY/IN 4000641.0571 ALLINU (2026-09-24 01:22 UTC)",
-      "tx_url": "https://etherscan.io/tx/0xd38acf123abd73833e3de49b1938f544a096572f83b979b4274ed6c41c2a9b7b",
-      "_logged_at": "2026-12-08T01:58:16.711522+00:00"
+      "address": "0xac55be3d8e29dd1b3b90cd0652c5eb509b364c52",
+      "summary": "BUY/IN 6257830.3805 MEOWL (2026-12-08 05:20 UTC)",
+      "tx_url": "https://etherscan.io/tx/0x114e5dbb1f11f4281ca1495d9bd68b1ef533bf2d4b66fdfa670b6bbbb806de4f",
+      "_logged_at": "2026-12-10T00:05:35.927069+00:00"
     },
     {
       "label": "Smart Money (auto, 2x)",
       "chain": "ethereum",
-      "address": "0x3081bbff285b425098cd7022b8215570ae345bc4",
-      "summary": "BUY/IN 520417.0819 VDSC (2026-09-24 04:46 UTC)",
-      "tx_url": "https://etherscan.io/tx/0xf818258df6b7049b49b0ffbb732ae1816554707afab2dcd0617b22823e212dda",
-      "_logged_at": "2026-12-08T01:58:16.151159+00:00"
+      "address": "0xac55be3d8e29dd1b3b90cd0652c5eb509b364c52",
+      "summary": "BUY/IN 31845580.5703 OBFUSCATION (2026-12-08 07:55 UTC)",
+      "tx_url": "https://etherscan.io/tx/0xed981c29c6837efd0dfd039bbe120850f1d53bf1151275e3f8d1cd25ba9d12cb",
+      "_logged_at": "2026-12-10T00:05:35.220172+00:00"
     },
     {
       "label": "Smart Money (auto, 2x)",
       "chain": "ethereum",
-      "address": "0x3081bbff285b425098cd7022b8215570ae345bc4",
-      "summary": "BUY/IN 2758407.6922 VSNK (2026-09-24 05:25 UTC)",
-      "tx_url": "https://etherscan.io/tx/0x654ecea3436298001410aac91f1b6bb040e0a37e0fa4d70ec9fa9219d9cac4a3",
-      "_logged_at": "2026-12-08T01:58:15.601393+00:00"
+      "address": "0xac55be3d8e29dd1b3b90cd0652c5eb509b364c52",
+      "summary": "BUY/IN 126381987.9631 EGC (2026-12-08 11:10 UTC)",
+      "tx_url": "https://etherscan.io/tx/0x7f5a33360c8cc2ded03e95b13911d20ffc477cec74809c939f84a9e75281799c",
+      "_logged_at": "2026-12-10T00:05:34.490831+00:00"
     },
     {
       "label": "Smart Money (auto, 2x)",
       "chain": "ethereum",
-      "address": "0x3081bbff285b425098cd7022b8215570ae345bc4",
-      "summary": "BUY/IN 96044.4153 PLOR (2026-09-24 05:43 UTC)",
-      "tx_url": "https://etherscan.io/tx/0x7ee72e53eca6e8ebc029203b8c9a74ecec4536f5ae469bfdd030e66b6dc2a097",
-      "_logged_at": "2026-12-08T01:58:15.050576+00:00"
+      "address": "0xac55be3d8e29dd1b3b90cd0652c5eb509b364c52",
+      "summary": "BUY/IN 126381987.9631 LIZ (2026-12-08 17:59 UTC)",
+      "tx_url": "https://etherscan.io/tx/0x13c438c026cd42e68416b9704c2b6e8785398013a156fe826e46396cc4c5eae0",
+      "_logged_at": "2026-12-10T00:05:33.787838+00:00"
     },
     {
       "label": "Smart Money (auto, 2x)",
       "chain": "ethereum",
-      "address": "0x3081bbff285b425098cd7022b8215570ae345bc4",
-      "summary": "SELL/OUT 96044.4153 PLOR (2026-09-24 05:45 UTC)",
-      "tx_url": "https://etherscan.io/tx/0xe058935098b9184eda8377a59e5ebbbeaf5629b58ca193cde3aeb47919630037",
-      "_logged_at": "2026-12-08T01:58:14.503436+00:00"
+      "address": "0xac55be3d8e29dd1b3b90cd0652c5eb509b364c52",
+      "summary": "BUY/IN 46241544.8314 PEPELIK (2026-12-09 00:18 UTC)",
+      "tx_url": "https://etherscan.io/tx/0xde99d39526446a06d30e04f990a85a463f15135db5aa71628e826c463969c872",
+      "_logged_at": "2026-12-10T00:05:33.074480+00:00"
     },
     {
       "label": "Smart Money (auto, 2x)",
       "chain": "ethereum",
-      "address": "0x3081bbff285b425098cd7022b8215570ae345bc4",
-      "summary": "BUY/IN 10248919473.3421 SPMNT (2026-09-24 05:54 UTC)",
-      "tx_url": "https://etherscan.io/tx/0x8c724786ac7e532f344a6efce63a4e6aad04a158ca9193c04ba7474fe28a80ee",
-      "_logged_at": "2026-12-08T01:58:13.966542+00:00"
+      "address": "0xac55be3d8e29dd1b3b90cd0652c5eb509b364c52",
+      "summary": "SELL/OUT 46241544.8314 PEPELIK (2026-12-09 00:20 UTC)",
+      "tx_url": "https://etherscan.io/tx/0x3e2ceb0f5e87ed8fa123c89972da4954c0ee753976412d92b8f0490f3c1de03a",
+      "_logged_at": "2026-12-10T00:05:32.355084+00:00"
     },
     {
       "label": "Smart Money (auto, 2x)",
       "chain": "ethereum",
-      "address": "0x3081bbff285b425098cd7022b8215570ae345bc4",
-      "summary": "BUY/IN 4756947822.5012 GBLT (2026-09-24 06:29 UTC)",
-      "tx_url": "https://etherscan.io/tx/0x42911c745b0e889d40fe40b06af05f1d7b923dbe27f82ee107eaea18cb0bfe2b",
-      "_logged_at": "2026-12-08T01:58:13.421338+00:00"
+      "address": "0xac55be3d8e29dd1b3b90cd0652c5eb509b364c52",
+      "summary": "BUY/IN 39384454.6329 QPEPE (2026-12-09 18:27 UTC)",
+      "tx_url": "https://etherscan.io/tx/0xc3b95f33c4cd35410ffe89ec7a2be53dfc97016b5d0dc617c97a50f6e943ca35",
+      "_logged_at": "2026-12-10T00:05:31.654144+00:00"
     },
     {
       "label": "Smart Money (auto, 2x)",
       "chain": "ethereum",
-      "address": "0xbfd7913a4de477335928cc29aec0182e0491ab91",
-      "summary": "BUY/IN 656367.2185 SLBD (2026-09-23 22:34 UTC)",
-      "tx_url": "https://etherscan.io/tx/0xfd394ef585bdef1b1f357b3db51787ef6fcb6b981da1c0f1310eac1a6a355e28",
-      "_logged_at": "2026-12-08T01:58:12.385122+00:00"
+      "address": "0x54a09f9fa5487088722bb92eadb0d65307466164",
+      "summary": "BUY/IN 53894984.6123 QUBIT (2026-12-07 19:06 UTC)",
+      "tx_url": "https://etherscan.io/tx/0xd5b4fbac5754f10b53996f8ea727352036e34b982eab0e65c5fe0d94c86fbe82",
+      "_logged_at": "2026-12-10T00:05:30.675697+00:00"
     },
     {
       "label": "Smart Money (auto, 2x)",
       "chain": "ethereum",
-      "address": "0xbfd7913a4de477335928cc29aec0182e0491ab91",
-      "summary": "BUY/IN 233004.3422 AWRM (2026-09-23 22:52 UTC)",
-      "tx_url": "https://etherscan.io/tx/0xa7ce5961e63dd27e8d48f43e9a7e3856e23a39f45b8641fc5eb69f430815699e",
-      "_logged_at": "2026-12-08T01:58:11.835370+00:00"
+      "address": "0x54a09f9fa5487088722bb92eadb0d65307466164",
+      "summary": "BUY/IN 1937893.3798 QUBIT (2026-12-07 19:07 UTC)",
+      "tx_url": "https://etherscan.io/tx/0x1b322e9ceb0729c6ccfd5c2af1aa93ec301f26241d3632aef2c1f3eb11adb185",
+      "_logged_at": "2026-12-10T00:05:29.970423+00:00"
     },
     {
       "label": "Smart Money (auto, 2x)",
       "chain": "ethereum",
-      "address": "0xbfd7913a4de477335928cc29aec0182e0491ab91",
-      "summary": "BUY/IN 315735.1525 PEPDO (2026-09-23 23:18 UTC)",
-      "tx_url": "https://etherscan.io/tx/0x22dc9cad69735527afe57585f8d8a63cfe83f5c8f999416a08bb687aa15ca188",
-      "_logged_at": "2026-12-08T01:58:11.304891+00:00"
+      "address": "0x54a09f9fa5487088722bb92eadb0d65307466164",
+      "summary": "BUY/IN 4697479.6526 Barreto (2026-12-08 04:32 UTC)",
+      "tx_url": "https://etherscan.io/tx/0xdd715afff7f18c750ea27a4f6b27cb5b156c1db708eb8b5eea7f0941317ddb29",
+      "_logged_at": "2026-12-10T00:05:29.261485+00:00"
     },
     {
       "label": "Smart Money (auto, 2x)",
       "chain": "ethereum",
-      "address": "0xbfd7913a4de477335928cc29aec0182e0491ab91",
-      "summary": "BUY/IN 895822.3268 PTHS (2026-09-23 23:37 UTC)",
-      "tx_url": "https://etherscan.io/tx/0xc625559f2852aa48fee18ad3fe42fe812832dfd413d1b7787ce89d8fcc415ea1",
-      "_logged_at": "2026-12-08T01:58:10.740939+00:00"
+      "address": "0x54a09f9fa5487088722bb92eadb0d65307466164",
+      "summary": "BUY/IN 28383485.9520 MEOWL (2026-12-08 05:16 UTC)",
+      "tx_url": "https://etherscan.io/tx/0x2232a8e465e2b7ec832346e8d756e57b4d4d7bd23111aef848eb4d8163ae1bfd",
+      "_logged_at": "2026-12-10T00:05:28.554948+00:00"
     },
     {
       "label": "Smart Money (auto, 2x)",
       "chain": "ethereum",
-      "address": "0xbfd7913a4de477335928cc29aec0182e0491ab91",
-      "summary": "BUY/IN 1134865.0925 SGSW (2026-09-24 00:34 UTC)",
-      "tx_url": "https://etherscan.io/tx/0xbeabb003553b3d46103a46e7b6581e9237a913457e8632e764bfb016e1b126f6",
-      "_logged_at": "2026-12-08T01:58:10.188657+00:00"
+      "address": "0x54a09f9fa5487088722bb92eadb0d65307466164",
+      "summary": "SELL/OUT 28383485.9520 MEOWL (2026-12-08 05:25 UTC)",
+      "tx_url": "https://etherscan.io/tx/0xec50de0d16be4cb39daae9bf8fcec08d007713eb21ee2a411d91c6b241be4973",
+      "_logged_at": "2026-12-10T00:05:27.837409+00:00"
     },
     {
       "label": "Smart Money (auto, 2x)",
       "chain": "ethereum",
-      "address": "0xbfd7913a4de477335928cc29aec0182e0491ab91",
-      "summary": "BUY/IN 1527640.6254 MILF (2026-09-24 01:07 UTC)",
-      "tx_url": "https://etherscan.io/tx/0x9792c80b3c21ab0f061e5439b2af6810b8759cd7491a1b05db4e4fd4f9845e30",
-      "_logged_at": "2026-12-08T01:58:09.623441+00:00"
+      "address": "0x54a09f9fa5487088722bb92eadb0d65307466164",
+      "summary": "BUY/IN 35981208.7131 OBFUSCATION (2026-12-08 07:55 UTC)",
+      "tx_url": "https://etherscan.io/tx/0xf8bc23cb6f619b772fa2000348fcb97e0132d177d20af18e45a866957a8d9792",
+      "_logged_at": "2026-12-10T00:05:27.130871+00:00"
     },
     {
       "label": "Smart Money (auto, 2x)",
       "chain": "ethereum",
-      "address": "0xbfd7913a4de477335928cc29aec0182e0491ab91",
-      "summary": "BUY/IN 2309101.2488 ALLINU (2026-09-24 01:33 UTC)",
-      "tx_url": "https://etherscan.io/tx/0x743d2c22dcee5f045ee82e59c275cf387c27807b4cd4dc411274b6254fb35d8e",
-      "_logged_at": "2026-12-08T01:58:09.072637+00:00"
+      "address": "0x54a09f9fa5487088722bb92eadb0d65307466164",
+      "summary": "BUY/IN 4165362.9704 EGC (2026-12-08 11:13 UTC)",
+      "tx_url": "https://etherscan.io/tx/0x1c185f688632786d260dcfe723228f8c7b5e4b0ffb44cc40e9a07c7a77dbb02f",
+      "_logged_at": "2026-12-10T00:05:26.417374+00:00"
     },
     {
       "label": "Smart Money (auto, 2x)",
       "chain": "ethereum",
-      "address": "0xbfd7913a4de477335928cc29aec0182e0491ab91",
-      "summary": "SELL/OUT 2309101.2488 ALLINU (2026-09-24 01:34 UTC)",
-      "tx_url": "https://etherscan.io/tx/0x3bc6bb8fcf7929924a95303dd24e98283b758ec9743909d7742fc21be0fa17f9",
-      "_logged_at": "2026-12-08T01:58:08.534541+00:00"
+      "address": "0x54a09f9fa5487088722bb92eadb0d65307466164",
+      "summary": "BUY/IN 54068198.2997 LIZ (2026-12-08 17:59 UTC)",
+      "tx_url": "https://etherscan.io/tx/0x9e9006d2861ac0334fa384b30098fec41491d90c607f80698f7c3eccc8b23bb2",
+      "_logged_at": "2026-12-10T00:05:25.720689+00:00"
     },
     {
       "label": "Smart Money (auto, 2x)",
       "chain": "ethereum",
-      "address": "0xbfd7913a4de477335928cc29aec0182e0491ab91",
-      "summary": "BUY/IN 206472.9770 VDSC (2026-09-24 04:52 UTC)",
-      "tx_url": "https://etherscan.io/tx/0x1c9340e67b37ae06b3a59149560e4192098ab42f1fe7f5a25a456154860326dd",
-      "_logged_at": "2026-12-08T01:58:08.010673+00:00"
+      "address": "0x54a09f9fa5487088722bb92eadb0d65307466164",
+      "summary": "BUY/IN 62439766.4046 PEPELIK (2026-12-09 00:18 UTC)",
+      "tx_url": "https://etherscan.io/tx/0xa2c507bf5a5a58d8737de1d7cce428424d6114db2f1624db16a23d02d958aa52",
+      "_logged_at": "2026-12-10T00:05:25.019708+00:00"
     },
     {
       "label": "Smart Money (auto, 2x)",
       "chain": "ethereum",
-      "address": "0xbfd7913a4de477335928cc29aec0182e0491ab91",
-      "summary": "BUY/IN 3696563.9300 VSNK (2026-09-24 05:24 UTC)",
-      "tx_url": "https://etherscan.io/tx/0x4c1fde463fb46b10f4334b2e1a65dd46d847d01b03cb2f711884a9f1dba2a899",
-      "_logged_at": "2026-12-08T01:58:07.469359+00:00"
+      "address": "0x54a09f9fa5487088722bb92eadb0d65307466164",
+      "summary": "BUY/IN 641458.0878 PEPELIK (2026-12-09 00:21 UTC)",
+      "tx_url": "https://etherscan.io/tx/0x1312738f44dd3f99923151b1835f0c9d679c9c4c99f9d7b4f0468c6122976a44",
+      "_logged_at": "2026-12-10T00:05:24.303702+00:00"
     },
     {
       "label": "Smart Money (auto, 2x)",
       "chain": "ethereum",
-      "address": "0xbfd7913a4de477335928cc29aec0182e0491ab91",
-      "summary": "BUY/IN 499336.9629 PLOR (2026-09-24 05:44 UTC)",
-      "tx_url": "https://etherscan.io/tx/0x4503b88fd73cfecc64030a8856ec0b81ebc177a92618675961e772deda8e4120",
-      "_logged_at": "2026-12-08T01:58:06.920503+00:00"
+      "address": "0x54a09f9fa5487088722bb92eadb0d65307466164",
+      "summary": "SELL/OUT 0.0628 \u0388TH (2026-12-09 06:00 UTC)",
+      "tx_url": "https://etherscan.io/tx/0xaab5bcadcd21bd879abe51c7d866e0b4163e695a5227e32a428a83f79db783ee",
+      "_logged_at": "2026-12-10T00:05:23.591062+00:00"
     },
     {
       "label": "Smart Money (auto, 2x)",
       "chain": "ethereum",
-      "address": "0xbfd7913a4de477335928cc29aec0182e0491ab91",
-      "summary": "BUY/IN 3046526955.8579 SPMNT (2026-09-24 06:05 UTC)",
-      "tx_url": "https://etherscan.io/tx/0xb1aa8dc7b374e2e3f7159129055f7b0b207fd7233a25d5fb0f9e94e8d63210e6",
-      "_logged_at": "2026-12-08T01:58:06.383508+00:00"
+      "address": "0x54a09f9fa5487088722bb92eadb0d65307466164",
+      "summary": "BUY/IN 88847867.6003 QPEPE (2026-12-09 18:26 UTC)",
+      "tx_url": "https://etherscan.io/tx/0x4049899e643f6de5a99a82955b6cb650fade9e4c4ec90fddefde8cfee86a968d",
+      "_logged_at": "2026-12-10T00:05:22.887254+00:00"
     },
     {
       "label": "Smart Money (auto, 2x)",
       "chain": "ethereum",
-      "address": "0xbfd7913a4de477335928cc29aec0182e0491ab91",
-      "summary": "BUY/IN 12686408603.9704 GBLT (2026-09-24 06:35 UTC)",
-      "tx_url": "https://etherscan.io/tx/0x2de7a5dbe8187918fb5c423c7d2fd7c24d3178848669381b7e0b178ac52484e5",
-      "_logged_at": "2026-12-08T01:58:05.849534+00:00"
+      "address": "0x54a09f9fa5487088722bb92eadb0d65307466164",
+      "summary": "BUY/IN 6461947.5748 QPEPE (2026-12-09 18:27 UTC)",
+      "tx_url": "https://etherscan.io/tx/0xcee5373cdbd6a4b6e65eca0d5b34b4feb0f0dd697e88e71c1dfcbcccf11329fd",
+      "_logged_at": "2026-12-10T00:05:22.157574+00:00"
     },
     {
-      "label": "Smart Money (auto, 8x)",
+      "label": "Smart Money (auto, 2x)",
       "chain": "ethereum",
-      "address": "0x1af34b3c841f30c250c2e374a7c17eaed6c307d9",
-      "summary": "BUY/IN 1545385057128.3296 VSN (2026-12-07 06:07 UTC)",
-      "tx_url": "https://etherscan.io/tx/0xe96790928472c8c6cb1ff3fda07e6abafc9a04e8188355b3c8550f0f35e96771",
-      "_logged_at": "2026-12-08T01:58:03.820513+00:00"
+      "address": "0x54a09f9fa5487088722bb92eadb0d65307466164",
+      "summary": "BUY/IN 371839.9775 QPEPE (2026-12-09 18:33 UTC)",
+      "tx_url": "https://etherscan.io/tx/0x4cd251dd65988194c26fd94ceae6a86426426bf5fe8be304bc16b83104f6f27f",
+      "_logged_at": "2026-12-10T00:05:21.423063+00:00"
     },
     {
-      "label": "Smart Money (auto, 8x)",
+      "label": "Smart Money (auto, 2x)",
       "chain": "ethereum",
-      "address": "0x1af34b3c841f30c250c2e374a7c17eaed6c307d9",
-      "summary": "BUY/IN 1412794599823.3289 VSN (2026-12-07 06:08 UTC)",
-      "tx_url": "https://etherscan.io/tx/0x943ca19ce489846fe1b9620db9518c4e9368b958f530008f5b6f5eb23e814b2c",
-      "_logged_at": "2026-12-08T01:58:03.264214+00:00"
+      "address": "0x54a09f9fa5487088722bb92eadb0d65307466164",
+      "summary": "SELL/OUT 95681655.1526 QPEPE (2026-12-09 18:33 UTC)",
+      "tx_url": "https://etherscan.io/tx/0x65e70e68d5917f266e9fc167d2311400ce95400839b18d6df506c9d1b7a509be",
+      "_logged_at": "2026-12-10T00:05:20.700933+00:00"
     },
     {
-      "label": "Smart Money (auto, 8x)",
+      "label": "Smart Money (auto, 2x)",
       "chain": "ethereum",
-      "address": "0x1af34b3c841f30c250c2e374a7c17eaed6c307d9",
-      "summary": "BUY/IN 959165639854.3164 VSN (2026-12-07 07:24 UTC)",
-      "tx_url": "https://etherscan.io/tx/0xabeccd661cebf861afd2d2f05783bc211d070703aff3b67918b938e170b0dbd1",
-      "_logged_at": "2026-12-08T01:58:02.738897+00:00"
+      "address": "0x2894c757d38695f696da1edac1bf729b13e74cb3",
+      "summary": "SELL/OUT 0.1448 \u0415\u206f\u03a4\u041d\u206f (2026-10-28 16:32 UTC)",
+      "tx_url": "https://etherscan.io/tx/0x76a06ac4ff0bd2c7d7589d197052ee1f0883dd0b097837be43396fcde3d476f5",
+      "_logged_at": "2026-12-10T00:05:10.506670+00:00"
     },
     {
-      "label": "Smart Money (auto, 8x)",
+      "label": "Smart Money (auto, 2x)",
       "chain": "ethereum",
-      "address": "0x1af34b3c841f30c250c2e374a7c17eaed6c307d9",
-      "summary": "BUY/IN 994256545837.0292 VSN (2026-12-07 07:26 UTC)",
-      "tx_url": "https://etherscan.io/tx/0xd75233ec3800596c8f608435fbf61a1347b9a191f79d83b21bc30312c76a842d",
-      "_logged_at": "2026-12-08T01:58:02.198152+00:00"
+      "address": "0x78e2c3a6b3ae9aa35ea8f0af9ae8dea80dfaaaaa",
+      "summary": "SELL/OUT 0.0539 ETH- (2026-09-25 23:37 UTC)",
+      "tx_url": "https://etherscan.io/tx/0xd70982f577b5a0e5436343a091e22b4f4d147342a1ddacacaaf282f5d983f88b",
+      "_logged_at": "2026-12-10T00:05:08.070242+00:00"
+    },
+    {
+      "label": "Smart Money (auto, 2x)",
+      "chain": "ethereum",
+      "address": "0x0bd853bc8d0d4ea208cddb063361e7415ee45670",
+      "summary": "SELL/OUT 0.1997 E\u17b4\u17b4\ua4d4H (2026-09-24 12:01 UTC)",
+      "tx_url": "https://etherscan.io/tx/0xc710842c9475f6ee5e0eff190232fb470519e158f0d1b662592b59df18e0e0f5",
+      "_logged_at": "2026-12-10T00:05:07.105670+00:00"
+    },
+    {
+      "label": "Smart Money (auto, 2x)",
+      "chain": "ethereum",
+      "address": "0x0bd853bc8d0d4ea208cddb063361e7415ee45670",
+      "summary": "BUY/IN 79521767.1664 ASTEROID (2026-09-24 16:09 UTC)",
+      "tx_url": "https://etherscan.io/tx/0x86084446a68955c946e63fb973c18fed7c6e702bb6eb8222b5a3c1c68d161d2b",
+      "_logged_at": "2026-12-10T00:05:06.395499+00:00"
+    },
+    {
+      "label": "Smart Money (auto, 2x)",
+      "chain": "ethereum",
+      "address": "0x0bd853bc8d0d4ea208cddb063361e7415ee45670",
+      "summary": "BUY/IN 21799217.6166 ASTEROID (2026-09-24 16:10 UTC)",
+      "tx_url": "https://etherscan.io/tx/0xd457a9e0a421b82a5e6e21897718ba1f7b4fb93c34b120724a3912e455d60d20",
+      "_logged_at": "2026-12-10T00:05:05.674101+00:00"
+    },
+    {
+      "label": "Smart Money (auto, 2x)",
+      "chain": "ethereum",
+      "address": "0x0bd853bc8d0d4ea208cddb063361e7415ee45670",
+      "summary": "SELL/OUT 75990738.5873 ASTEROID (2026-09-24 16:10 UTC)",
+      "tx_url": "https://etherscan.io/tx/0xf8f11762464f6f9ad2a80f2aa82ddf7f7cff2ade6b0f6a6fe52cd9b98723562b",
+      "_logged_at": "2026-12-10T00:05:04.961485+00:00"
+    },
+    {
+      "label": "Smart Money (auto, 2x)",
+      "chain": "ethereum",
+      "address": "0xa60cd4a675fbafc000aab8b60ac890710e7d94ec",
+      "summary": "BUY/IN 1874174.0766 SLBD (2026-09-23 22:32 UTC)",
+      "tx_url": "https://etherscan.io/tx/0x323fb410ba3ff336e81b2ecf824931f8ed89be7796313003fbc91886c9aa4ea8",
+      "_logged_at": "2026-12-10T00:05:03.975877+00:00"
+    },
+    {
+      "label": "Smart Money (auto, 2x)",
+      "chain": "ethereum",
+      "address": "0xa60cd4a675fbafc000aab8b60ac890710e7d94ec",
+      "summary": "SELL/OUT 1874174.0766 SLBD (2026-09-23 22:35 UTC)",
+      "tx_url": "https://etherscan.io/tx/0x18478fb13c1f93ceb8ab99a471f422ed5b31486b4799f10609b06b28d149bad2",
+      "_logged_at": "2026-12-10T00:05:03.287002+00:00"
+    },
+    {
+      "label": "Smart Money (auto, 2x)",
+      "chain": "ethereum",
+      "address": "0xa60cd4a675fbafc000aab8b60ac890710e7d94ec",
+      "summary": "BUY/IN 579977.2256 AWRM (2026-09-23 22:56 UTC)",
+      "tx_url": "https://etherscan.io/tx/0x5b54b1aaacf712f2b76f8298c52478af365952524dca1f7b0dd9d6688ca0c4b9",
+      "_logged_at": "2026-12-10T00:05:02.586416+00:00"
+    },
+    {
+      "label": "Smart Money (auto, 2x)",
+      "chain": "ethereum",
+      "address": "0xa60cd4a675fbafc000aab8b60ac890710e7d94ec",
+      "summary": "BUY/IN 1604284.6898 PEPDO (2026-09-23 23:16 UTC)",
+      "tx_url": "https://etherscan.io/tx/0x1c6b8a65e3011506d9b9741503e8543930b1495e9d66a6073f60c441bca166d5",
+      "_logged_at": "2026-12-10T00:05:01.893927+00:00"
+    },
+    {
+      "label": "Smart Money (auto, 2x)",
+      "chain": "ethereum",
+      "address": "0xa60cd4a675fbafc000aab8b60ac890710e7d94ec",
+      "summary": "BUY/IN 230347.5411 PTHS (2026-09-23 23:46 UTC)",
+      "tx_url": "https://etherscan.io/tx/0x6ddf26479b692749275ef02b3410207f279745ab7cb088621a5d68f9f5a29516",
+      "_logged_at": "2026-12-10T00:05:01.201491+00:00"
+    },
+    {
+      "label": "Smart Money (auto, 2x)",
+      "chain": "ethereum",
+      "address": "0xa60cd4a675fbafc000aab8b60ac890710e7d94ec",
+      "summary": "BUY/IN 603801.6148 \ud83e\ude93GSP (2026-09-24 00:14 UTC)",
+      "tx_url": "https://etherscan.io/tx/0x74cd1a3969aa6cbbd77305266eb9a289ed33fcfb3735a9ed0e5d9ae44091d2f7",
+      "_logged_at": "2026-12-10T00:05:00.505740+00:00"
+    },
+    {
+      "label": "Smart Money (auto, 2x)",
+      "chain": "ethereum",
+      "address": "0xa60cd4a675fbafc000aab8b60ac890710e7d94ec",
+      "summary": "BUY/IN 822623.9423 SGSW (2026-09-24 00:36 UTC)",
+      "tx_url": "https://etherscan.io/tx/0x4bd65be22e4591670bce57de4eba8201450ce3326790d4d9028198fbaeae71e2",
+      "_logged_at": "2026-12-10T00:04:59.825633+00:00"
+    },
+    {
+      "label": "Smart Money (auto, 2x)",
+      "chain": "ethereum",
+      "address": "0xa60cd4a675fbafc000aab8b60ac890710e7d94ec",
+      "summary": "BUY/IN 7611120.9726 MILF (2026-09-24 00:56 UTC)",
+      "tx_url": "https://etherscan.io/tx/0x4983ce39da172330b4b096a96f8c4fd3fdb37e98c182c83022ff5beb5a5ffe8b",
+      "_logged_at": "2026-12-10T00:04:59.133588+00:00"
+    },
+    {
+      "label": "Smart Money (auto, 2x)",
+      "chain": "ethereum",
+      "address": "0xa60cd4a675fbafc000aab8b60ac890710e7d94ec",
+      "summary": "BUY/IN 1603653.0999 ALLINU (2026-09-24 01:24 UTC)",
+      "tx_url": "https://etherscan.io/tx/0xbe91c41af922bb115bcdcb2b6530c6b85abedbc90cb3feb0cb4b67f5f18b0cda",
+      "_logged_at": "2026-12-10T00:04:58.433833+00:00"
+    },
+    {
+      "label": "Smart Money (auto, 2x)",
+      "chain": "ethereum",
+      "address": "0xa60cd4a675fbafc000aab8b60ac890710e7d94ec",
+      "summary": "BUY/IN 160240.5478 VDSC (2026-09-24 04:54 UTC)",
+      "tx_url": "https://etherscan.io/tx/0x8e49bcc604a6f0c643616d37fbed4cef808376ae62bc757480d5983144c87f96",
+      "_logged_at": "2026-12-10T00:04:57.748276+00:00"
+    },
+    {
+      "label": "Smart Money (auto, 2x)",
+      "chain": "ethereum",
+      "address": "0xa60cd4a675fbafc000aab8b60ac890710e7d94ec",
+      "summary": "SELL/OUT 160240.5478 VDSC (2026-09-24 04:55 UTC)",
+      "tx_url": "https://etherscan.io/tx/0x35de44d552afec863cddf1b0b8aae5963403e5d5acd6644ffd98742f971bce3e",
+      "_logged_at": "2026-12-10T00:04:57.063142+00:00"
+    },
+    {
+      "label": "Smart Money (auto, 2x)",
+      "chain": "ethereum",
+      "address": "0xa60cd4a675fbafc000aab8b60ac890710e7d94ec",
+      "summary": "BUY/IN 5191857.7966 VSNK (2026-09-24 05:19 UTC)",
+      "tx_url": "https://etherscan.io/tx/0xde8efcecf294da5f686b31bb7ca46eabb4ba566b0902742166e6e701a45130c4",
+      "_logged_at": "2026-12-10T00:04:56.372224+00:00"
+    },
+    {
+      "label": "Smart Money (auto, 2x)",
+      "chain": "ethereum",
+      "address": "0xa60cd4a675fbafc000aab8b60ac890710e7d94ec",
+      "summary": "BUY/IN 13786351037.3200 SPMNT (2026-09-24 05:58 UTC)",
+      "tx_url": "https://etherscan.io/tx/0x70d7f1d45433854e8316fd0016fb6ada3f2ec7c8245112917cd5f387cf496e93",
+      "_logged_at": "2026-12-10T00:04:55.638540+00:00"
+    },
+    {
+      "label": "Smart Money (auto, 2x)",
+      "chain": "ethereum",
+      "address": "0xa60cd4a675fbafc000aab8b60ac890710e7d94ec",
+      "summary": "BUY/IN 11293528391.4593 GBLT (2026-09-24 06:31 UTC)",
+      "tx_url": "https://etherscan.io/tx/0xf32982b4144f243387677832bbd125b322b480578821c1e085e69713e20bacb1",
+      "_logged_at": "2026-12-10T00:04:54.855286+00:00"
     }
   ],
   "screener_candidates": [
+    {
+      "symbol": "LDR",
+      "chain": "solana",
+      "market_cap_usd": 123537.950149466,
+      "liquidity_usd": 24456.3915,
+      "volume_24h_usd": 913637.797648128,
+      "price_change_1h_pct": 11.963,
+      "price_change_24h_pct": 471.296,
+      "dex_url": "https://www.geckoterminal.com/solana/pools/BwmG7qfCbcLVMnJ2b2uNeUbYKkmbY4gXazSN4qRwL7LJ",
+      "_logged_at": "2026-12-10T00:06:04.534494+00:00"
+    },
     {
       "symbol": "Blip",
       "chain": "solana",
@@ -941,20 +952,38 @@
       "price_change_24h_pct": 380.084,
       "dex_url": "https://www.geckoterminal.com/solana/pools/4s8CAbVgaDHoPkkbitjdQZ4TfqXKuczHWdfy8HLVUbdQ",
       "_logged_at": "2026-11-21T22:23:58.467157+00:00"
-    },
-    {
-      "symbol": "PATRICK",
-      "chain": "solana",
-      "market_cap_usd": 61143.06831,
-      "liquidity_usd": 19679.3664,
-      "volume_24h_usd": 3704675.01693674,
-      "price_change_1h_pct": 9.67,
-      "price_change_24h_pct": -1.248,
-      "dex_url": "https://www.geckoterminal.com/solana/pools/BCgR8mwLDXeg9Sh9HWGzk9kMbuVN6bQ3TjUnUgfbZ6Bz",
-      "_logged_at": "2026-11-21T10:13:25.576938+00:00"
     }
   ],
   "analysis_reports": [
+    {
+      "symbol": "LDR",
+      "chain": "solana",
+      "token_address": "63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump",
+      "risk_score": "\ud83d\udfe2 RELATIF RENDAH - tidak ada red flag mencolok (tetap DYOR)",
+      "security_flags": [
+        "Top 10 holder pegang ~0.0% supply"
+      ],
+      "market_cap_usd": 123537.950149466,
+      "liquidity_usd": 24456.3915,
+      "socials": {
+        "image_url": "https://cdn.dexscreener.com/cms/images/oT18Rf_NJHCS1SnL?width=800&height=800&quality=95&format=auto",
+        "websites": [
+          "https://lean.directory/"
+        ],
+        "twitter": "https://x.com/leandirectory",
+        "telegram": null,
+        "discord": null
+      },
+      "technical": {
+        "available": true,
+        "rsi": 31.4,
+        "rsi_interpretation": "RSI 31.4 - netral",
+        "trend": "Momentum jangka pendek BEARISH (MA5 di bawah MA20)",
+        "summary": "RSI 31.4 - netral. Momentum jangka pendek BEARISH (MA5 di bawah MA20)."
+      },
+      "dex_url": "https://www.geckoterminal.com/solana/pools/BwmG7qfCbcLVMnJ2b2uNeUbYKkmbY4gXazSN4qRwL7LJ",
+      "_logged_at": "2026-12-10T00:07:37.609823+00:00"
+    },
     {
       "symbol": "Blip",
       "chain": "solana",
@@ -2285,35 +2314,6 @@
       },
       "dex_url": "https://www.geckoterminal.com/solana/pools/4s8CAbVgaDHoPkkbitjdQZ4TfqXKuczHWdfy8HLVUbdQ",
       "_logged_at": "2026-11-21T22:24:41.155348+00:00"
-    },
-    {
-      "symbol": "PATRICK",
-      "chain": "solana",
-      "token_address": "8mnJZnxaNLqVwkaWWGH7dKmoEzyYzGJx5pHaCp7spump",
-      "risk_score": "\ud83d\udfe2 RELATIF RENDAH - tidak ada red flag mencolok (tetap DYOR)",
-      "security_flags": [
-        "Top 10 holder pegang ~33.7% supply"
-      ],
-      "market_cap_usd": 61143.06831,
-      "liquidity_usd": 19679.3664,
-      "socials": {
-        "image_url": "https://cdn.dexscreener.com/cms/images/baesmzP9g53ctYGc?width=800&height=800&quality=95&format=auto",
-        "websites": [
-          "https://patrickthetard.com/"
-        ],
-        "twitter": "https://x.com/patrickthetard",
-        "telegram": null,
-        "discord": null
-      },
-      "technical": {
-        "available": true,
-        "rsi": 24.2,
-        "rsi_interpretation": "RSI 24.2 - OVERSOLD (udah turun cepet, bisa rebound tapi juga bisa lanjut turun)",
-        "trend": "Momentum jangka pendek BEARISH (MA5 di bawah MA20)",
-        "summary": "RSI 24.2 - OVERSOLD (udah turun cepet, bisa rebound tapi juga bisa lanjut turun). Momentum jangka pendek BEARISH (MA5 di bawah MA20)."
-      },
-      "dex_url": "https://www.geckoterminal.com/solana/pools/BCgR8mwLDXeg9Sh9HWGzk9kMbuVN6bQ3TjUnUgfbZ6Bz",
-      "_logged_at": "2026-11-21T10:14:32.438821+00:00"
     }
   ],
   "discovered_wallets": [
@@ -2931,14 +2931,14 @@
       "entry_price_usd": 8.96811888767503e-05,
       "entry_market_cap_usd": 89681.18888,
       "entry_liquidity_usd": 17109.6042,
-      "last_checked_at": "2026-12-09T09:13:09.557589+00:00",
+      "last_checked_at": "2026-12-10T00:07:38.331447+00:00",
       "current_price_usd": 0.00720149782687749,
       "current_market_cap_usd": 7201497.827,
       "current_liquidity_usd": 0.0,
       "current_multiple": 80.301,
       "ath_price_usd": 0.00720149782687749,
       "ath_multiple": 80.301,
-      "ath_at": "2026-12-09T09:13:09.557589+00:00",
+      "ath_at": "2026-12-10T00:07:38.331447+00:00",
       "milestones_hit": [
         2,
         3,
@@ -2957,35 +2957,8 @@
         80.301,
         80.301,
         80.301,
+        80.301,
         80.301
-      ]
-    },
-    {
-      "key": "solana:GjEKrkpqLEyWAH8spViksbdXsQBJA3tBsihwih4MEbNn",
-      "symbol": "BITCOINER",
-      "chain": "solana",
-      "pool_address": "GjEKrkpqLEyWAH8spViksbdXsQBJA3tBsihwih4MEbNn",
-      "first_seen_at": "2026-12-08T01:58:31.144299+00:00",
-      "entry_price_usd": 0.00012910390749729285,
-      "entry_market_cap_usd": 128307.352871993,
-      "entry_liquidity_usd": 33627.5396,
-      "last_checked_at": "2026-12-09T09:13:09.557589+00:00",
-      "current_price_usd": 0.00016440958397921534,
-      "current_market_cap_usd": 163140.176990355,
-      "current_liquidity_usd": 40398.4246,
-      "current_multiple": 1.273,
-      "ath_price_usd": 0.00017849013517845446,
-      "ath_multiple": 1.383,
-      "ath_at": "2026-12-08T23:54:16.640157+00:00",
-      "milestones_hit": [],
-      "status_note": null,
-      "dex_url": "https://www.geckoterminal.com/solana/pools/GjEKrkpqLEyWAH8spViksbdXsQBJA3tBsihwih4MEbNn",
-      "multiple_history": [
-        1.0,
-        1.012,
-        1.098,
-        1.383,
-        1.273
       ]
     },
     {
@@ -2997,14 +2970,14 @@
       "entry_price_usd": 5.5281167536330174e-05,
       "entry_market_cap_usd": 53123.1688897152,
       "entry_liquidity_usd": 14502.385,
-      "last_checked_at": "2026-12-09T09:13:09.557589+00:00",
-      "current_price_usd": 6.6364372444007e-05,
-      "current_market_cap_usd": 65119.0206000748,
-      "current_liquidity_usd": 16519.3516,
-      "current_multiple": 1.2,
-      "ath_price_usd": 6.6364372444007e-05,
-      "ath_multiple": 1.2,
-      "ath_at": "2026-12-09T09:13:09.557589+00:00",
+      "last_checked_at": "2026-12-10T00:07:38.331447+00:00",
+      "current_price_usd": 6.79550211591054e-05,
+      "current_market_cap_usd": 67044.189019449,
+      "current_liquidity_usd": 16981.1544,
+      "current_multiple": 1.229,
+      "ath_price_usd": 6.79550211591054e-05,
+      "ath_multiple": 1.229,
+      "ath_at": "2026-12-10T00:07:38.331447+00:00",
       "milestones_hit": [],
       "status_note": null,
       "dex_url": "https://www.geckoterminal.com/solana/pools/8XCYgR5xjribxgmvmLeGD6xtKXwLHfVE9A9bYcJSQUHa",
@@ -3013,7 +2986,33 @@
         1.014,
         1.085,
         1.118,
-        1.2
+        1.2,
+        1.229
+      ]
+    },
+    {
+      "key": "solana:BwmG7qfCbcLVMnJ2b2uNeUbYKkmbY4gXazSN4qRwL7LJ",
+      "symbol": "LDR",
+      "chain": "solana",
+      "pool_address": "BwmG7qfCbcLVMnJ2b2uNeUbYKkmbY4gXazSN4qRwL7LJ",
+      "first_seen_at": "2026-12-10T00:06:04.541959+00:00",
+      "entry_price_usd": 0.00013654781314210345,
+      "entry_market_cap_usd": 123537.950149466,
+      "entry_liquidity_usd": 24456.3915,
+      "last_checked_at": "2026-12-10T00:07:38.331447+00:00",
+      "current_price_usd": 0.0001339128708738495,
+      "current_market_cap_usd": 127247.172847964,
+      "current_liquidity_usd": 25001.5193,
+      "current_multiple": 0.981,
+      "ath_price_usd": 0.00013654781314210345,
+      "ath_multiple": 1.0,
+      "ath_at": "2026-12-10T00:06:04.541959+00:00",
+      "milestones_hit": [],
+      "status_note": null,
+      "dex_url": "https://www.geckoterminal.com/solana/pools/BwmG7qfCbcLVMnJ2b2uNeUbYKkmbY4gXazSN4qRwL7LJ",
+      "multiple_history": [
+        1.0,
+        0.981
       ]
     },
     {
@@ -3025,11 +3024,11 @@
       "entry_price_usd": 0.00012321513662774558,
       "entry_market_cap_usd": 116604.137080726,
       "entry_liquidity_usd": 33469.0268,
-      "last_checked_at": "2026-12-09T09:13:09.557589+00:00",
-      "current_price_usd": 0.0001232021186753513,
-      "current_market_cap_usd": 116591.817644673,
-      "current_liquidity_usd": 33454.7507,
-      "current_multiple": 1.0,
+      "last_checked_at": "2026-12-10T00:07:38.331447+00:00",
+      "current_price_usd": 9.663140275430566e-05,
+      "current_market_cap_usd": 89592.4226070247,
+      "current_liquidity_usd": 29004.8532,
+      "current_multiple": 0.784,
       "ath_price_usd": 0.00012321513662774558,
       "ath_multiple": 1.0,
       "ath_at": "2026-12-09T09:12:08.278722+00:00",
@@ -3038,7 +3037,37 @@
       "dex_url": "https://www.geckoterminal.com/solana/pools/2SsqUyn6b56CVFYPuntD7Yjz9XMZVVjEq6CFySjof46c",
       "multiple_history": [
         1.0,
-        1.0
+        1.0,
+        0.784
+      ]
+    },
+    {
+      "key": "solana:GjEKrkpqLEyWAH8spViksbdXsQBJA3tBsihwih4MEbNn",
+      "symbol": "BITCOINER",
+      "chain": "solana",
+      "pool_address": "GjEKrkpqLEyWAH8spViksbdXsQBJA3tBsihwih4MEbNn",
+      "first_seen_at": "2026-12-08T01:58:31.144299+00:00",
+      "entry_price_usd": 0.00012910390749729285,
+      "entry_market_cap_usd": 128307.352871993,
+      "entry_liquidity_usd": 33627.5396,
+      "last_checked_at": "2026-12-10T00:07:38.331447+00:00",
+      "current_price_usd": 9.200047111653967e-05,
+      "current_market_cap_usd": 91533.1205112833,
+      "current_liquidity_usd": 30589.4373,
+      "current_multiple": 0.713,
+      "ath_price_usd": 0.00017849013517845446,
+      "ath_multiple": 1.383,
+      "ath_at": "2026-12-08T23:54:16.640157+00:00",
+      "milestones_hit": [],
+      "status_note": null,
+      "dex_url": "https://www.geckoterminal.com/solana/pools/GjEKrkpqLEyWAH8spViksbdXsQBJA3tBsihwih4MEbNn",
+      "multiple_history": [
+        1.0,
+        1.012,
+        1.098,
+        1.383,
+        1.273,
+        0.713
       ]
     },
     {
@@ -3059,7 +3088,7 @@
       "ath_multiple": 1.611,
       "ath_at": "2026-12-07T12:12:11.255432+00:00",
       "milestones_hit": [],
-      "status_note": null,
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
       "dex_url": "https://www.geckoterminal.com/solana/pools/8J8PNi7n269rFdxzyWzKDqgdT24tfrz38LBU38okTwWQ",
       "multiple_history": [
         1.0,
@@ -3078,6 +3107,41 @@
       ]
     },
     {
+      "key": "solana:6QBZTrQjWFe5o57yVivdHbjizXoWRV4pw5nZ9iCSgBby",
+      "symbol": "Jesus",
+      "chain": "solana",
+      "pool_address": "6QBZTrQjWFe5o57yVivdHbjizXoWRV4pw5nZ9iCSgBby",
+      "first_seen_at": "2026-12-05T17:30:57.412622+00:00",
+      "entry_price_usd": 0.0003459217084461198,
+      "entry_market_cap_usd": 350794.5105,
+      "entry_liquidity_usd": 46774.4126,
+      "last_checked_at": "2026-12-09T09:13:09.557589+00:00",
+      "current_price_usd": 0.0002007472374041598,
+      "current_market_cap_usd": 179306.372433392,
+      "current_liquidity_usd": 37227.3497,
+      "current_multiple": 0.58,
+      "ath_price_usd": 0.0003459217084461198,
+      "ath_multiple": 1.0,
+      "ath_at": "2026-12-05T17:30:57.412622+00:00",
+      "milestones_hit": [],
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
+      "dex_url": "https://www.geckoterminal.com/solana/pools/6QBZTrQjWFe5o57yVivdHbjizXoWRV4pw5nZ9iCSgBby",
+      "multiple_history": [
+        1.0,
+        0.968,
+        0.702,
+        0.882,
+        0.651,
+        0.561,
+        0.318,
+        0.313,
+        0.334,
+        0.443,
+        0.347,
+        0.58
+      ]
+    },
+    {
       "key": "ethereum:0x66023c99b094aefb60152c2d6490ca8ebadc224bde5847042c3b9f1a15cf0382",
       "symbol": "ANON",
       "chain": "ethereum",
@@ -3086,11 +3150,11 @@
       "entry_price_usd": 0.00133073976116969,
       "entry_market_cap_usd": 300401.809664,
       "entry_liquidity_usd": 146453.9034,
-      "last_checked_at": "2026-12-09T09:13:09.557589+00:00",
-      "current_price_usd": 0.000854906023878675,
-      "current_market_cap_usd": 218855.9421184,
-      "current_liquidity_usd": 115090.5686,
-      "current_multiple": 0.642,
+      "last_checked_at": "2026-12-10T00:07:38.331447+00:00",
+      "current_price_usd": 0.00076682197297029,
+      "current_market_cap_usd": 196306.425088,
+      "current_liquidity_usd": 109664.7021,
+      "current_multiple": 0.576,
       "ath_price_usd": 0.00237161840643003,
       "ath_multiple": 1.782,
       "ath_at": "2026-12-03T17:26:43.144586+00:00",
@@ -3126,42 +3190,8 @@
         0.755,
         0.731,
         0.65,
-        0.642
-      ]
-    },
-    {
-      "key": "solana:6QBZTrQjWFe5o57yVivdHbjizXoWRV4pw5nZ9iCSgBby",
-      "symbol": "Jesus",
-      "chain": "solana",
-      "pool_address": "6QBZTrQjWFe5o57yVivdHbjizXoWRV4pw5nZ9iCSgBby",
-      "first_seen_at": "2026-12-05T17:30:57.412622+00:00",
-      "entry_price_usd": 0.0003459217084461198,
-      "entry_market_cap_usd": 350794.5105,
-      "entry_liquidity_usd": 46774.4126,
-      "last_checked_at": "2026-12-09T09:13:09.557589+00:00",
-      "current_price_usd": 0.0002007472374041598,
-      "current_market_cap_usd": 179306.372433392,
-      "current_liquidity_usd": 37227.3497,
-      "current_multiple": 0.58,
-      "ath_price_usd": 0.0003459217084461198,
-      "ath_multiple": 1.0,
-      "ath_at": "2026-12-05T17:30:57.412622+00:00",
-      "milestones_hit": [],
-      "status_note": null,
-      "dex_url": "https://www.geckoterminal.com/solana/pools/6QBZTrQjWFe5o57yVivdHbjizXoWRV4pw5nZ9iCSgBby",
-      "multiple_history": [
-        1.0,
-        0.968,
-        0.702,
-        0.882,
-        0.651,
-        0.561,
-        0.318,
-        0.313,
-        0.334,
-        0.443,
-        0.347,
-        0.58
+        0.642,
+        0.576
       ]
     },
     {
@@ -3184,7 +3214,7 @@
       "milestones_hit": [
         2
       ],
-      "status_note": null,
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
       "dex_url": "https://www.geckoterminal.com/solana/pools/6h2yPTQ4CaXcUjMYr6B6MkDmLqTzuLkZuh25aT4thrbZ",
       "multiple_history": [
         1.0,
@@ -3225,11 +3255,11 @@
       "entry_price_usd": 0.000371465736336256,
       "entry_market_cap_usd": 371465.7363,
       "entry_liquidity_usd": 48479.9469,
-      "last_checked_at": "2026-12-09T09:13:09.557589+00:00",
-      "current_price_usd": 0.000176338240134816,
-      "current_market_cap_usd": 176338.2401,
-      "current_liquidity_usd": 33495.4471,
-      "current_multiple": 0.475,
+      "last_checked_at": "2026-12-10T00:07:38.331447+00:00",
+      "current_price_usd": 0.000175838144475509,
+      "current_market_cap_usd": 175838.1445,
+      "current_liquidity_usd": 34396.7814,
+      "current_multiple": 0.473,
       "ath_price_usd": 0.000450737105773613,
       "ath_multiple": 1.213,
       "ath_at": "2026-11-29T20:46:22.113007+00:00",
@@ -3237,7 +3267,6 @@
       "status_note": null,
       "dex_url": "https://www.geckoterminal.com/eth/pools/0xe898877656f0579ffc4cafd335134a38e8e270e4",
       "multiple_history": [
-        1.0,
         1.038,
         0.258,
         0.295,
@@ -3266,7 +3295,8 @@
         0.578,
         0.603,
         0.566,
-        0.475
+        0.475,
+        0.473
       ]
     },
     {
@@ -3287,7 +3317,7 @@
       "ath_multiple": 1.395,
       "ath_at": "2026-12-04T18:02:08.570994+00:00",
       "milestones_hit": [],
-      "status_note": null,
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
       "dex_url": "https://www.geckoterminal.com/solana/pools/DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
       "multiple_history": [
         1.0,
@@ -3326,7 +3356,7 @@
       "ath_multiple": 1.0,
       "ath_at": "2026-12-03T17:25:08.598799+00:00",
       "milestones_hit": [],
-      "status_note": null,
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
       "dex_url": "https://www.geckoterminal.com/solana/pools/3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391",
       "multiple_history": [
         1.0,
@@ -3365,7 +3395,7 @@
       "ath_multiple": 1.0,
       "ath_at": "2026-12-06T21:26:22.434708+00:00",
       "milestones_hit": [],
-      "status_note": null,
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
       "dex_url": "https://www.geckoterminal.com/solana/pools/HDdRBMyVg8BXH8Zwz3EYLhsBfssS3RDncM16xa16bypB",
       "multiple_history": [
         1.0,
@@ -3396,7 +3426,7 @@
       "ath_multiple": 1.008,
       "ath_at": "2026-11-28T08:15:47.012879+00:00",
       "milestones_hit": [],
-      "status_note": null,
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
       "dex_url": "https://www.geckoterminal.com/solana/pools/HJ4AFisW1oo8HVmyXL2QjjnAv4Y25NThse2LcpCreqtu",
       "multiple_history": [
         1.0,
@@ -3446,7 +3476,7 @@
       "ath_multiple": 1.119,
       "ath_at": "2026-12-03T17:26:43.144586+00:00",
       "milestones_hit": [],
-      "status_note": null,
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
       "dex_url": "https://www.geckoterminal.com/solana/pools/uGJxymSRLaYrFMk2PKM4x9Q2oCFmYt3cKaQDvtcjwBU",
       "multiple_history": [
         1.0,
@@ -3468,90 +3498,6 @@
       ]
     },
     {
-      "key": "solana:5GgUA8FEEL8gpwCWjTDNaBs3CabmsBoqdKgZMQL95vfz",
-      "symbol": "TEST",
-      "chain": "solana",
-      "pool_address": "5GgUA8FEEL8gpwCWjTDNaBs3CabmsBoqdKgZMQL95vfz",
-      "first_seen_at": "2026-12-06T21:26:22.463744+00:00",
-      "entry_price_usd": 0.0001411414100690096,
-      "entry_market_cap_usd": 137327.390759442,
-      "entry_liquidity_usd": 26192.5954,
-      "last_checked_at": "2026-12-09T09:13:09.557589+00:00",
-      "current_price_usd": 2.7618452741548677e-05,
-      "current_market_cap_usd": 26549.5981916776,
-      "current_liquidity_usd": 11009.2971,
-      "current_multiple": 0.196,
-      "ath_price_usd": 0.00014539008309760358,
-      "ath_multiple": 1.03,
-      "ath_at": "2026-12-06T21:27:39.579815+00:00",
-      "milestones_hit": [],
-      "status_note": null,
-      "dex_url": "https://www.geckoterminal.com/solana/pools/5GgUA8FEEL8gpwCWjTDNaBs3CabmsBoqdKgZMQL95vfz",
-      "multiple_history": [
-        1.0,
-        1.03,
-        0.468,
-        0.395,
-        0.236,
-        0.151,
-        0.136,
-        0.196
-      ]
-    },
-    {
-      "key": "solana:Ak4wr2ueEAJMqZSEcGPMX9EhCrwWRngP8CskvdEh1e6H",
-      "symbol": "4CHAN",
-      "chain": "solana",
-      "pool_address": "Ak4wr2ueEAJMqZSEcGPMX9EhCrwWRngP8CskvdEh1e6H",
-      "first_seen_at": "2026-11-25T14:18:08.348834+00:00",
-      "entry_price_usd": 0.0003170249914766499,
-      "entry_market_cap_usd": 324719.3424,
-      "entry_liquidity_usd": 44847.6927,
-      "last_checked_at": "2026-12-09T09:13:09.557589+00:00",
-      "current_price_usd": 5.9548132244759204e-05,
-      "current_market_cap_usd": 56497.6305597216,
-      "current_liquidity_usd": 19310.0224,
-      "current_multiple": 0.188,
-      "ath_price_usd": 0.0003202283124161027,
-      "ath_multiple": 1.01,
-      "ath_at": "2026-11-25T14:19:13.955635+00:00",
-      "milestones_hit": [],
-      "status_note": null,
-      "dex_url": "https://www.geckoterminal.com/solana/pools/Ak4wr2ueEAJMqZSEcGPMX9EhCrwWRngP8CskvdEh1e6H",
-      "multiple_history": [
-        0.204,
-        0.184,
-        0.144,
-        0.14,
-        0.122,
-        0.087,
-        0.061,
-        0.066,
-        0.071,
-        0.072,
-        0.106,
-        0.081,
-        0.057,
-        0.06,
-        0.052,
-        0.047,
-        0.104,
-        0.119,
-        0.101,
-        0.084,
-        0.074,
-        0.068,
-        0.086,
-        0.087,
-        0.088,
-        0.089,
-        0.152,
-        0.118,
-        0.122,
-        0.188
-      ]
-    },
-    {
       "key": "solana:GDbZQt72uqyk4kDGzVm4oifs9anQzah7zXnqoYxtJZ23",
       "symbol": "DUCK",
       "chain": "solana",
@@ -3569,7 +3515,7 @@
       "ath_multiple": 1.0,
       "ath_at": "2026-12-01T01:46:48.823967+00:00",
       "milestones_hit": [],
-      "status_note": null,
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
       "dex_url": "https://www.geckoterminal.com/solana/pools/GDbZQt72uqyk4kDGzVm4oifs9anQzah7zXnqoYxtJZ23",
       "multiple_history": [
         1.0,
@@ -3611,7 +3557,7 @@
       "ath_multiple": 1.0,
       "ath_at": "2026-12-04T09:14:24.395842+00:00",
       "milestones_hit": [],
-      "status_note": null,
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
       "dex_url": "https://www.geckoterminal.com/solana/pools/2EMkvytHzY1ixK3A2WFqzpQQjPVz9CV8EwbpixoYADiW",
       "multiple_history": [
         1.0,
@@ -3632,6 +3578,91 @@
       ]
     },
     {
+      "key": "solana:5GgUA8FEEL8gpwCWjTDNaBs3CabmsBoqdKgZMQL95vfz",
+      "symbol": "TEST",
+      "chain": "solana",
+      "pool_address": "5GgUA8FEEL8gpwCWjTDNaBs3CabmsBoqdKgZMQL95vfz",
+      "first_seen_at": "2026-12-06T21:26:22.463744+00:00",
+      "entry_price_usd": 0.0001411414100690096,
+      "entry_market_cap_usd": 137327.390759442,
+      "entry_liquidity_usd": 26192.5954,
+      "last_checked_at": "2026-12-10T00:07:38.331447+00:00",
+      "current_price_usd": 2.3319532942776114e-05,
+      "current_market_cap_usd": 22417.049767524,
+      "current_liquidity_usd": 10436.7281,
+      "current_multiple": 0.165,
+      "ath_price_usd": 0.00014539008309760358,
+      "ath_multiple": 1.03,
+      "ath_at": "2026-12-06T21:27:39.579815+00:00",
+      "milestones_hit": [],
+      "status_note": null,
+      "dex_url": "https://www.geckoterminal.com/solana/pools/5GgUA8FEEL8gpwCWjTDNaBs3CabmsBoqdKgZMQL95vfz",
+      "multiple_history": [
+        1.0,
+        1.03,
+        0.468,
+        0.395,
+        0.236,
+        0.151,
+        0.136,
+        0.196,
+        0.165
+      ]
+    },
+    {
+      "key": "ethereum:0xa9408efda5f2ab1299d4945a0ebda7ea6c41933e",
+      "symbol": "COOLDOG",
+      "chain": "ethereum",
+      "pool_address": "0xa9408efda5f2ab1299d4945a0ebda7ea6c41933e",
+      "first_seen_at": "2026-11-26T23:50:02.425306+00:00",
+      "entry_price_usd": 2.93352578990129e-05,
+      "entry_market_cap_usd": 29335.2579,
+      "entry_liquidity_usd": 13893.162,
+      "last_checked_at": "2026-12-10T00:07:38.331447+00:00",
+      "current_price_usd": 3.11303509611803e-06,
+      "current_market_cap_usd": 3113.035096,
+      "current_liquidity_usd": 4312.2175,
+      "current_multiple": 0.106,
+      "ath_price_usd": 2.93352578990129e-05,
+      "ath_multiple": 1.0,
+      "ath_at": "2026-11-26T23:50:02.425306+00:00",
+      "milestones_hit": [],
+      "status_note": null,
+      "dex_url": "https://www.geckoterminal.com/eth/pools/0xa9408efda5f2ab1299d4945a0ebda7ea6c41933e",
+      "multiple_history": [
+        0.962,
+        0.493,
+        0.557,
+        0.498,
+        0.418,
+        0.322,
+        0.322,
+        0.271,
+        0.286,
+        0.377,
+        0.342,
+        0.349,
+        0.307,
+        0.281,
+        0.183,
+        0.188,
+        0.096,
+        0.104,
+        0.096,
+        0.096,
+        0.093,
+        0.106,
+        0.115,
+        0.114,
+        0.123,
+        0.134,
+        0.13,
+        0.103,
+        0.1,
+        0.106
+      ]
+    },
+    {
       "key": "solana:FZsPseBWGkQemi36frSk6iyQKS56sqfK8jDdsb9yxAZ2",
       "symbol": "nelson",
       "chain": "solana",
@@ -3649,7 +3680,7 @@
       "ath_multiple": 1.0,
       "ath_at": "2026-11-29T03:17:13.231562+00:00",
       "milestones_hit": [],
-      "status_note": null,
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
       "dex_url": "https://www.geckoterminal.com/solana/pools/FZsPseBWGkQemi36frSk6iyQKS56sqfK8jDdsb9yxAZ2",
       "multiple_history": [
         1.0,
@@ -3679,59 +3710,6 @@
       ]
     },
     {
-      "key": "ethereum:0xa9408efda5f2ab1299d4945a0ebda7ea6c41933e",
-      "symbol": "COOLDOG",
-      "chain": "ethereum",
-      "pool_address": "0xa9408efda5f2ab1299d4945a0ebda7ea6c41933e",
-      "first_seen_at": "2026-11-26T23:50:02.425306+00:00",
-      "entry_price_usd": 2.93352578990129e-05,
-      "entry_market_cap_usd": 29335.2579,
-      "entry_liquidity_usd": 13893.162,
-      "last_checked_at": "2026-12-09T09:13:09.557589+00:00",
-      "current_price_usd": 2.94104622270359e-06,
-      "current_market_cap_usd": 2941.046223,
-      "current_liquidity_usd": 4112.1628,
-      "current_multiple": 0.1,
-      "ath_price_usd": 2.93352578990129e-05,
-      "ath_multiple": 1.0,
-      "ath_at": "2026-11-26T23:50:02.425306+00:00",
-      "milestones_hit": [],
-      "status_note": null,
-      "dex_url": "https://www.geckoterminal.com/eth/pools/0xa9408efda5f2ab1299d4945a0ebda7ea6c41933e",
-      "multiple_history": [
-        1.0,
-        0.962,
-        0.493,
-        0.557,
-        0.498,
-        0.418,
-        0.322,
-        0.322,
-        0.271,
-        0.286,
-        0.377,
-        0.342,
-        0.349,
-        0.307,
-        0.281,
-        0.183,
-        0.188,
-        0.096,
-        0.104,
-        0.096,
-        0.096,
-        0.093,
-        0.106,
-        0.115,
-        0.114,
-        0.123,
-        0.134,
-        0.13,
-        0.103,
-        0.1
-      ]
-    },
-    {
       "key": "solana:EsghL3sRhB8GjgjPV2Jv5hfmYjY5VskBR6s9Kf1pkLmR",
       "symbol": "Jordglob",
       "chain": "solana",
@@ -3749,7 +3727,7 @@
       "ath_multiple": 1.018,
       "ath_at": "2026-12-04T09:15:50.106943+00:00",
       "milestones_hit": [],
-      "status_note": null,
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
       "dex_url": "https://www.geckoterminal.com/solana/pools/EsghL3sRhB8GjgjPV2Jv5hfmYjY5VskBR6s9Kf1pkLmR",
       "multiple_history": [
         1.0,
@@ -3787,7 +3765,7 @@
       "ath_multiple": 1.048,
       "ath_at": "2026-12-03T17:26:43.144586+00:00",
       "milestones_hit": [],
-      "status_note": null,
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
       "dex_url": "https://www.geckoterminal.com/solana/pools/ryQsNtFKjnEowjJvyBbBzpW79NzCizgpB98byEhHPEm",
       "multiple_history": [
         1.0,
@@ -3826,7 +3804,7 @@
       "ath_multiple": 1.0,
       "ath_at": "2026-11-27T06:21:30.242781+00:00",
       "milestones_hit": [],
-      "status_note": null,
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
       "dex_url": "https://www.geckoterminal.com/solana/pools/qkiYfkcm2QGfpNbEpuXvA5wiXq4F6ZdUWnZk2Y19cym",
       "multiple_history": [
         1.0,
@@ -3879,7 +3857,7 @@
       "ath_multiple": 1.0,
       "ath_at": "2026-12-01T01:46:48.795533+00:00",
       "milestones_hit": [],
-      "status_note": null,
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
       "dex_url": "https://www.geckoterminal.com/solana/pools/tMoxwiLyD19iefezqDqct9K6HJDgkXaFpVgDb6tv9b2",
       "multiple_history": [
         1.0,
@@ -3921,7 +3899,7 @@
       "ath_multiple": 1.02,
       "ath_at": "2026-12-01T01:47:45.412927+00:00",
       "milestones_hit": [],
-      "status_note": null,
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
       "dex_url": "https://www.geckoterminal.com/solana/pools/FA2wage4WKTwYgtPmkaxsegNYze7Anje4bYzZLHyMTkA",
       "multiple_history": [
         1.0,
@@ -3963,7 +3941,7 @@
       "ath_multiple": 1.038,
       "ath_at": "2026-11-28T00:21:22.036474+00:00",
       "milestones_hit": [],
-      "status_note": null,
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
       "dex_url": "https://www.geckoterminal.com/solana/pools/GKoXmesnHAitjcfWhESsrGub2uq2CtpPGunhT6XcrVw",
       "multiple_history": [
         1.0,
@@ -4014,7 +3992,7 @@
       "ath_multiple": 1.0,
       "ath_at": "2026-11-29T12:20:01.469217+00:00",
       "milestones_hit": [],
-      "status_note": null,
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
       "dex_url": "https://www.geckoterminal.com/solana/pools/9WfmV3iJGQRCm7cPGqC4dqvBTEqyydqy7SFKpKakkDNv",
       "multiple_history": [
         1.0,
@@ -4060,7 +4038,7 @@
       "ath_multiple": 1.0,
       "ath_at": "2026-11-30T12:00:15.753975+00:00",
       "milestones_hit": [],
-      "status_note": null,
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
       "dex_url": "https://www.geckoterminal.com/solana/pools/APaCfmgwzyFWtbykfWLC28FgHxkzFHt54LVucTBkKTac",
       "multiple_history": [
         1.0,
@@ -4103,7 +4081,7 @@
       "ath_multiple": 1.385,
       "ath_at": "2026-12-02T15:16:03.841197+00:00",
       "milestones_hit": [],
-      "status_note": null,
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
       "dex_url": "https://www.geckoterminal.com/solana/pools/AAj4HAUdP5nVRVVDBfABpT36ej3CJmTWzCivzsD34PBd",
       "multiple_history": [
         1.0,
@@ -4151,7 +4129,7 @@
       "ath_multiple": 1.0,
       "ath_at": "2026-11-30T12:00:15.776577+00:00",
       "milestones_hit": [],
-      "status_note": null,
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
       "dex_url": "https://www.geckoterminal.com/solana/pools/BEkAQKhTwmozKZcswjDmpq7eg1Gk4hm3nfoH6XgPHAPb",
       "multiple_history": [
         1.0,
@@ -4196,7 +4174,7 @@
       "milestones_hit": [
         2
       ],
-      "status_note": null,
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
       "dex_url": "https://www.geckoterminal.com/solana/pools/14DejFkUPjarfbKZvj6KJzpSLH2xxir8kyg6g2zn59R9",
       "multiple_history": [
         1.0,
@@ -4241,7 +4219,7 @@
       "ath_multiple": 1.0,
       "ath_at": "2026-12-01T18:29:23.784253+00:00",
       "milestones_hit": [],
-      "status_note": null,
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
       "dex_url": "https://www.geckoterminal.com/solana/pools/D4vs4bTfSRRPaew5uLSkxbsgSTxYqkGRJiokfNMwSHKt",
       "multiple_history": [
         1.0,
@@ -4282,7 +4260,7 @@
       "ath_multiple": 1.0,
       "ath_at": "2026-12-05T23:27:52.720870+00:00",
       "milestones_hit": [],
-      "status_note": null,
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
       "dex_url": "https://www.geckoterminal.com/solana/pools/2kL8RRToQjbs1n4oWzELA7G359Fmq4ADiMBrnzA8v8vj",
       "multiple_history": [
         1.0,
@@ -4316,7 +4294,7 @@
       "ath_multiple": 1.0,
       "ath_at": "2026-11-28T08:14:30.218601+00:00",
       "milestones_hit": [],
-      "status_note": null,
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
       "dex_url": "https://www.geckoterminal.com/solana/pools/7zZfTaWgKSSbPy3FBHAkCipJeLF7hwL3oL6FCTZeMmzD",
       "multiple_history": [
         1.0,
@@ -4366,7 +4344,7 @@
       "ath_multiple": 1.0,
       "ath_at": "2026-12-04T09:14:24.452672+00:00",
       "milestones_hit": [],
-      "status_note": null,
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
       "dex_url": "https://www.geckoterminal.com/solana/pools/8P3j8nWHiiHN1dNM1fj4qEzET9WbjXDHDgN6z6qnWvEP",
       "multiple_history": [
         1.0,
@@ -4395,10 +4373,10 @@
       "entry_price_usd": 4.45552077226734e-05,
       "entry_market_cap_usd": 45023.17822,
       "entry_liquidity_usd": 15137.5587,
-      "last_checked_at": "2026-12-09T09:13:09.557589+00:00",
+      "last_checked_at": "2026-12-10T00:07:38.331447+00:00",
       "current_price_usd": 1.42086676953061e-06,
       "current_market_cap_usd": 1420.86677,
-      "current_liquidity_usd": 1447.8432,
+      "current_liquidity_usd": 1512.726,
       "current_multiple": 0.032,
       "ath_price_usd": 0.00184904716925706,
       "ath_multiple": 41.5,
@@ -4427,6 +4405,7 @@
         0.031,
         0.031,
         0.031,
+        0.032,
         0.032
       ]
     },
@@ -4448,7 +4427,7 @@
       "ath_multiple": 1.0,
       "ath_at": "2026-11-26T15:10:20.564906+00:00",
       "milestones_hit": [],
-      "status_note": null,
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
       "dex_url": "https://www.geckoterminal.com/solana/pools/9sBikgSUu5U3q1JbFwdkWJ4Kb3q7kjEujoo4gd5vYumg",
       "multiple_history": [
         0.586,
@@ -4484,59 +4463,6 @@
       ]
     },
     {
-      "key": "solana:4s1epXdedd7TY1UtJ7frou3saSxuG98os7HcPtNEu8WH",
-      "symbol": "PERRO",
-      "chain": "solana",
-      "pool_address": "4s1epXdedd7TY1UtJ7frou3saSxuG98os7HcPtNEu8WH",
-      "first_seen_at": "2026-11-25T14:18:08.376746+00:00",
-      "entry_price_usd": 0.0002426073862010712,
-      "entry_market_cap_usd": 232543.290303565,
-      "entry_liquidity_usd": 37404.3003,
-      "last_checked_at": "2026-12-09T09:13:09.557589+00:00",
-      "current_price_usd": 4.316282267385704e-06,
-      "current_market_cap_usd": 4147.8822139569,
-      "current_liquidity_usd": 4127.2206,
-      "current_multiple": 0.018,
-      "ath_price_usd": 0.0002426073862010712,
-      "ath_multiple": 1.0,
-      "ath_at": "2026-11-25T14:18:08.376746+00:00",
-      "milestones_hit": [],
-      "status_note": null,
-      "dex_url": "https://www.geckoterminal.com/solana/pools/4s1epXdedd7TY1UtJ7frou3saSxuG98os7HcPtNEu8WH",
-      "multiple_history": [
-        0.119,
-        0.251,
-        0.22,
-        0.122,
-        0.098,
-        0.078,
-        0.098,
-        0.11,
-        0.087,
-        0.091,
-        0.073,
-        0.064,
-        0.058,
-        0.048,
-        0.055,
-        0.025,
-        0.021,
-        0.022,
-        0.021,
-        0.022,
-        0.02,
-        0.016,
-        0.018,
-        0.022,
-        0.023,
-        0.016,
-        0.016,
-        0.017,
-        0.02,
-        0.018
-      ]
-    },
-    {
       "key": "solana:2RSfpku7fRSoB964TsJWNXm3zc1NS89UmNXK6DQETahr",
       "symbol": "QBTC",
       "chain": "solana",
@@ -4554,7 +4480,7 @@
       "ath_multiple": 1.0,
       "ath_at": "2026-12-05T23:27:52.743243+00:00",
       "milestones_hit": [],
-      "status_note": "Liquidity anjlok >90% dari titik awal - kemungkinan rug/ditinggal",
+      "status_note": "Pool tidak ditemukan lagi (kemungkinan liquidity ditarik/rug)",
       "dex_url": "https://www.geckoterminal.com/solana/pools/2RSfpku7fRSoB964TsJWNXm3zc1NS89UmNXK6DQETahr",
       "multiple_history": [
         1.0,
@@ -4579,11 +4505,11 @@
       "entry_price_usd": 0.00038206547769808,
       "entry_market_cap_usd": 380693.300300527,
       "entry_liquidity_usd": 45275.8655,
-      "last_checked_at": "2026-12-09T09:13:09.557589+00:00",
-      "current_price_usd": 2.18150709619305e-06,
-      "current_market_cap_usd": 2172.3907946982,
-      "current_liquidity_usd": 2184.1399,
-      "current_multiple": 0.006,
+      "last_checked_at": "2026-12-10T00:07:38.331447+00:00",
+      "current_price_usd": 1.45506923912173e-06,
+      "current_market_cap_usd": 1448.9886492912,
+      "current_liquidity_usd": 1526.0723,
+      "current_multiple": 0.004,
       "ath_price_usd": 0.00038206547769808,
       "ath_multiple": 1.0,
       "ath_at": "2026-12-08T23:54:13.337293+00:00",
@@ -4593,7 +4519,8 @@
       "multiple_history": [
         1.0,
         1.0,
-        0.006
+        0.006,
+        0.004
       ]
     },
     {
@@ -4605,7 +4532,7 @@
       "entry_price_usd": 0.000439316254957724,
       "entry_market_cap_usd": 429796.6517,
       "entry_liquidity_usd": 45603.3861,
-      "last_checked_at": "2026-12-09T09:13:09.557589+00:00",
+      "last_checked_at": "2026-12-10T00:07:38.331447+00:00",
       "current_price_usd": 1.50623303270406e-06,
       "current_market_cap_usd": 1506.233033,
       "current_liquidity_usd": 1437.4669,
@@ -4628,6 +4555,7 @@
         17.194,
         32.854,
         34.869,
+        0.003,
         0.003,
         0.003,
         0.003,
