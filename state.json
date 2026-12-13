@@ -1,6 +1,5 @@
 {
   "seen_txs": [
-    "0x5c8cfa9382119d0dd06bd15ae46fc2762e21ceadce92fc1366c070fb37765ec6",
     "0x8cc092c6a09c569a8231357ffaa516ba43035deede3ba3e2a85f171e0d0c9e94",
     "0x81001aa182da10cb3684fa814e80870961162289563611bf775757f81d09fae9",
     "0x69e594dc9c19849f4a2c5989b1d6d9bf49d900bd0e91c8229175385379a31738",
@@ -1999,7 +1998,8 @@
     "0x5563c0b4ff6b47e46d17966effe0a4063d7c1f78dca8cffe6fc265bdc91b4e90",
     "0x9960c1a354b156966f680265c6e21a63458c334ff0592c40e8f09bf1e7b16717",
     "0x68a63858a639f692cf79bbf596d45938eca63379132a56d38ce6884f31a9a9f4",
-    "0x4ba131b50d7912b0caa9fd5c18556d66532db6ba7ac0a96e7d4f1792bf025a89"
+    "0x4ba131b50d7912b0caa9fd5c18556d66532db6ba7ac0a96e7d4f1792bf025a89",
+    "0x0355766cc8510bea26f5b8cab81771bd2d7ce8e2a5b1d15fb8611d4a15315255"
   ],
   "seen_tokens": [
     "solana:2idKXG1UGHXeS4UezZV6776dCuEiB8y4aRGzvLvhXL8u",
@@ -2377,6 +2377,10 @@
     "solana:DigUmC14GLt7egv9Tg37qrb4AggPoytumMQd1zNK3PEM",
     "solana:45YzTFoNHrkgvg2UDmCGGALhYcarVXutu3C3Y4bwBkWX",
     "solana:8M5d7mEbAaGd6TZaQU96M15XHqevJAe8iUdHvdqazdjJ",
-    "solana:HBrSbaiVC3aMwbMLgz3HgjfmA2oftSoPShweqY1Bfq6M"
+    "solana:HBrSbaiVC3aMwbMLgz3HgjfmA2oftSoPShweqY1Bfq6M",
+    "solana:5YKGbzxj6pu3tvoFXi4hvNfA8hNWKhq7ruFqvsco5kh4",
+    "solana:AYvh3uiCUGTsrhgzBL6gqCRhbmLCpSqsztyc2qo8Xrhk",
+    "ethereum:0x855aaddfdb96cfaaf6088185ad71e95aebd7cf4a389037ce6aea95643ce3a002",
+    "ethereum:0xd8854503ff79a8d367e38ae6bf65c886f8d9310bdd3af0f57de3e0b1c345aed1"
   ]
 }
