@@ -8,11 +8,11 @@
       "entry_price_usd": 0.0002695002522189286,
       "entry_market_cap_usd": 275405.622524854,
       "entry_liquidity_usd": 36597.2035,
-      "last_checked_at": "2026-12-18T20:04:02.228432+00:00",
-      "current_price_usd": 2.6298044550839893e-05,
-      "current_market_cap_usd": 26080.6981131487,
-      "current_liquidity_usd": 11696.6663,
-      "current_multiple": 0.098,
+      "last_checked_at": "2026-12-18T23:42:09.028507+00:00",
+      "current_price_usd": 2.6770340287472123e-05,
+      "current_market_cap_usd": 26549.0904528014,
+      "current_liquidity_usd": 11784.097,
+      "current_multiple": 0.099,
       "ath_price_usd": 0.00043405193522340265,
       "ath_multiple": 1.611,
       "ath_at": "2026-12-07T12:12:11.255432+00:00",
@@ -20,7 +20,6 @@
       "status_note": null,
       "dex_url": "https://www.geckoterminal.com/solana/pools/8J8PNi7n269rFdxzyWzKDqgdT24tfrz38LBU38okTwWQ",
       "multiple_history": [
-        0.693,
         0.518,
         0.609,
         1.274,
@@ -49,7 +48,8 @@
         0.09,
         0.096,
         0.101,
-        0.098
+        0.098,
+        0.099
       ]
     },
     "solana:6QBZTrQjWFe5o57yVivdHbjizXoWRV4pw5nZ9iCSgBby": {
@@ -60,11 +60,11 @@
       "entry_price_usd": 0.0003459217084461198,
       "entry_market_cap_usd": 350794.5105,
       "entry_liquidity_usd": 46774.4126,
-      "last_checked_at": "2026-12-18T20:04:02.228432+00:00",
-      "current_price_usd": 0.0002105764625237453,
-      "current_market_cap_usd": 199007.012489017,
-      "current_liquidity_usd": 40813.6325,
-      "current_multiple": 0.609,
+      "last_checked_at": "2026-12-18T23:42:09.028507+00:00",
+      "current_price_usd": 0.0001946199211063738,
+      "current_market_cap_usd": 186227.657080801,
+      "current_liquidity_usd": 39532.7049,
+      "current_multiple": 0.563,
       "ath_price_usd": 0.0003459217084461198,
       "ath_multiple": 1.0,
       "ath_at": "2026-12-05T17:30:57.412622+00:00",
@@ -72,7 +72,6 @@
       "status_note": null,
       "dex_url": "https://www.geckoterminal.com/solana/pools/6QBZTrQjWFe5o57yVivdHbjizXoWRV4pw5nZ9iCSgBby",
       "multiple_history": [
-        0.702,
         0.882,
         0.651,
         0.561,
@@ -101,7 +100,8 @@
         0.762,
         0.665,
         0.63,
-        0.609
+        0.609,
+        0.563
       ]
     },
     "solana:2kL8RRToQjbs1n4oWzELA7G359Fmq4ADiMBrnzA8v8vj": {
@@ -112,10 +112,10 @@
       "entry_price_usd": 0.000199343245071328,
       "entry_market_cap_usd": 197991.7793,
       "entry_liquidity_usd": 27569.5779,
-      "last_checked_at": "2026-12-18T20:04:02.228432+00:00",
+      "last_checked_at": "2026-12-18T23:42:09.028507+00:00",
       "current_price_usd": 5.684054263382425e-06,
       "current_market_cap_usd": 5351.2712757543,
-      "current_liquidity_usd": 4028.3797,
+      "current_liquidity_usd": 4034.3442,
       "current_multiple": 0.029,
       "ath_price_usd": 0.000199343245071328,
       "ath_multiple": 1.0,
@@ -124,7 +124,6 @@
       "status_note": null,
       "dex_url": "https://www.geckoterminal.com/solana/pools/2kL8RRToQjbs1n4oWzELA7G359Fmq4ADiMBrnzA8v8vj",
       "multiple_history": [
-        0.681,
         0.967,
         0.863,
         0.208,
@@ -153,6 +152,7 @@
         0.027,
         0.028,
         0.027,
+        0.029,
         0.029
       ]
     },
@@ -164,10 +164,10 @@
       "entry_price_usd": 0.00026270839670462873,
       "entry_market_cap_usd": 262044.2957511,
       "entry_liquidity_usd": 33597.7905,
-      "last_checked_at": "2026-12-18T20:04:02.228432+00:00",
+      "last_checked_at": "2026-12-18T23:42:09.028507+00:00",
       "current_price_usd": 1.192128097601031e-06,
       "current_market_cap_usd": 1189.1998577238,
-      "current_liquidity_usd": 1416.5313,
+      "current_liquidity_usd": 1420.4795,
       "current_multiple": 0.005,
       "ath_price_usd": 0.00026270839670462873,
       "ath_multiple": 1.0,
@@ -176,7 +176,6 @@
       "status_note": "Liquidity anjlok >90% dari titik awal - kemungkinan rug/ditinggal",
       "dex_url": "https://www.geckoterminal.com/solana/pools/2RSfpku7fRSoB964TsJWNXm3zc1NS89UmNXK6DQETahr",
       "multiple_history": [
-        0.992,
         0.006,
         0.009,
         0.008,
@@ -186,6 +185,7 @@
         0.006,
         0.006,
         0.006,
+        0.005,
         0.005,
         0.005,
         0.005,
@@ -216,7 +216,7 @@
       "entry_price_usd": 0.000439316254957724,
       "entry_market_cap_usd": 429796.6517,
       "entry_liquidity_usd": 45603.3861,
-      "last_checked_at": "2026-12-18T20:04:02.228432+00:00",
+      "last_checked_at": "2026-12-18T23:42:09.028507+00:00",
       "current_price_usd": 1.506233033e-06,
       "current_market_cap_usd": 1506.233033,
       "current_liquidity_usd": 1437.4669,
@@ -234,10 +234,10 @@
       "status_note": "Liquidity anjlok >90% dari titik awal - kemungkinan rug/ditinggal",
       "dex_url": "https://www.geckoterminal.com/eth/pools/0x15cc88891168782d37c291c0f57161d071f29bdd225d527c82b3a8772b4ae0b8",
       "multiple_history": [
-        1.004,
         17.194,
         32.854,
         34.869,
+        0.003,
         0.003,
         0.003,
         0.003,
@@ -274,11 +274,11 @@
       "entry_price_usd": 0.0001293296894975021,
       "entry_market_cap_usd": 127803.33305104,
       "entry_liquidity_usd": 30384.0169,
-      "last_checked_at": "2026-12-18T20:04:02.228432+00:00",
-      "current_price_usd": 2.494385935173182e-05,
-      "current_market_cap_usd": 24092.9823920134,
-      "current_liquidity_usd": 13460.5257,
-      "current_multiple": 0.193,
+      "last_checked_at": "2026-12-18T23:42:09.028507+00:00",
+      "current_price_usd": 2.713518340378409e-05,
+      "current_market_cap_usd": 26209.556696376,
+      "current_liquidity_usd": 14113.5691,
+      "current_multiple": 0.21,
       "ath_price_usd": 0.0001293296894975021,
       "ath_multiple": 1.0,
       "ath_at": "2026-12-06T21:26:22.434708+00:00",
@@ -313,7 +313,8 @@
         0.193,
         0.192,
         0.191,
-        0.193
+        0.193,
+        0.21
       ]
     },
     "solana:5GgUA8FEEL8gpwCWjTDNaBs3CabmsBoqdKgZMQL95vfz": {
@@ -324,11 +325,11 @@
       "entry_price_usd": 0.0001411414100690096,
       "entry_market_cap_usd": 137327.390759442,
       "entry_liquidity_usd": 26192.5954,
-      "last_checked_at": "2026-12-18T20:04:02.228432+00:00",
-      "current_price_usd": 1.3320602658567677e-05,
-      "current_market_cap_usd": 12804.9290651289,
-      "current_liquidity_usd": 7392.0035,
-      "current_multiple": 0.094,
+      "last_checked_at": "2026-12-18T23:42:09.028507+00:00",
+      "current_price_usd": 1.1574071772040218e-05,
+      "current_market_cap_usd": 11126.0107213168,
+      "current_liquidity_usd": 6909.5907,
+      "current_multiple": 0.082,
       "ath_price_usd": 0.00014539008309760358,
       "ath_multiple": 1.03,
       "ath_at": "2026-12-06T21:27:39.579815+00:00",
@@ -364,7 +365,8 @@
         0.084,
         0.089,
         0.096,
-        0.094
+        0.094,
+        0.082
       ]
     },
     "ethereum:0x1fa496d1b60e02d944654a33d571b7737359507e9a5ed479ab1a184abcf3ebd9": {
@@ -375,14 +377,14 @@
       "entry_price_usd": 8.96811888767503e-05,
       "entry_market_cap_usd": 89681.18888,
       "entry_liquidity_usd": 17109.6042,
-      "last_checked_at": "2026-12-18T20:04:02.228432+00:00",
+      "last_checked_at": "2026-12-18T23:42:09.028507+00:00",
       "current_price_usd": 0.007201497827,
       "current_market_cap_usd": 7201497.827,
       "current_liquidity_usd": 0.0,
       "current_multiple": 80.301,
       "ath_price_usd": 0.007201497827,
       "ath_multiple": 80.301,
-      "ath_at": "2026-12-18T20:04:02.228432+00:00",
+      "ath_at": "2026-12-18T23:42:09.028507+00:00",
       "milestones_hit": [
         2,
         3,
@@ -422,6 +424,7 @@
         80.301,
         80.301,
         80.301,
+        80.301,
         80.301
       ]
     },
@@ -433,11 +436,11 @@
       "entry_price_usd": 0.00012910390749729285,
       "entry_market_cap_usd": 128307.352871993,
       "entry_liquidity_usd": 33627.5396,
-      "last_checked_at": "2026-12-18T20:04:02.228432+00:00",
-      "current_price_usd": 5.1705674944165594e-05,
-      "current_market_cap_usd": 51305.039440123,
-      "current_liquidity_usd": 22189.1341,
-      "current_multiple": 0.4,
+      "last_checked_at": "2026-12-18T23:42:09.028507+00:00",
+      "current_price_usd": 5.201216596170129e-05,
+      "current_market_cap_usd": 51609.1556495602,
+      "current_liquidity_usd": 22368.0688,
+      "current_multiple": 0.403,
       "ath_price_usd": 0.00017849013517845446,
       "ath_multiple": 1.383,
       "ath_at": "2026-12-08T23:54:16.640157+00:00",
@@ -470,7 +473,8 @@
         0.377,
         0.37,
         0.365,
-        0.4
+        0.4,
+        0.403
       ]
     },
     "solana:8XCYgR5xjribxgmvmLeGD6xtKXwLHfVE9A9bYcJSQUHa": {
@@ -481,11 +485,11 @@
       "entry_price_usd": 5.5281167536330174e-05,
       "entry_market_cap_usd": 53123.1688897152,
       "entry_liquidity_usd": 14502.385,
-      "last_checked_at": "2026-12-18T20:04:02.228432+00:00",
-      "current_price_usd": 1.0178462767068621e-05,
-      "current_market_cap_usd": 10037.7225705719,
-      "current_liquidity_usd": 5777.1417,
-      "current_multiple": 0.184,
+      "last_checked_at": "2026-12-18T23:42:09.028507+00:00",
+      "current_price_usd": 8.53805989450983e-06,
+      "current_market_cap_usd": 8420.0019642982,
+      "current_liquidity_usd": 5169.2703,
+      "current_multiple": 0.154,
       "ath_price_usd": 6.79550211591054e-05,
       "ath_multiple": 1.229,
       "ath_at": "2026-12-10T00:07:38.331447+00:00",
@@ -518,7 +522,8 @@
         0.192,
         0.207,
         0.191,
-        0.184
+        0.184,
+        0.154
       ]
     },
     "ethereum:0xaf497131d203b1e3b248972b6a7717c1e38cad3997b6d60e3cd6d37fff2c2178": {
@@ -529,7 +534,7 @@
       "entry_price_usd": 0.00038206547769808,
       "entry_market_cap_usd": 380693.300300527,
       "entry_liquidity_usd": 45275.8655,
-      "last_checked_at": "2026-12-18T20:04:02.228432+00:00",
+      "last_checked_at": "2026-12-18T23:42:09.028507+00:00",
       "current_price_usd": 1.455069239e-06,
       "current_market_cap_usd": 1448.9886492912,
       "current_liquidity_usd": 1469.0013,
@@ -564,6 +569,7 @@
         0.004,
         0.004,
         0.004,
+        0.004,
         0.004
       ]
     },
@@ -575,11 +581,11 @@
       "entry_price_usd": 0.00012321513662774558,
       "entry_market_cap_usd": 116604.137080726,
       "entry_liquidity_usd": 33469.0268,
-      "last_checked_at": "2026-12-18T20:04:02.228432+00:00",
-      "current_price_usd": 5.355047213758081e-05,
-      "current_market_cap_usd": 50676.6187718189,
-      "current_liquidity_usd": 21291.1226,
-      "current_multiple": 0.435,
+      "last_checked_at": "2026-12-18T23:42:09.028507+00:00",
+      "current_price_usd": 5.1459737189774045e-05,
+      "current_market_cap_usd": 48698.0857397091,
+      "current_liquidity_usd": 20698.8336,
+      "current_multiple": 0.418,
       "ath_price_usd": 0.00012321513662774558,
       "ath_multiple": 1.0,
       "ath_at": "2026-12-09T09:12:08.278722+00:00",
@@ -609,7 +615,8 @@
         0.532,
         0.512,
         0.383,
-        0.435
+        0.435,
+        0.418
       ]
     },
     "solana:BwmG7qfCbcLVMnJ2b2uNeUbYKkmbY4gXazSN4qRwL7LJ": {
@@ -620,11 +627,11 @@
       "entry_price_usd": 0.00013654781314210345,
       "entry_market_cap_usd": 123537.950149466,
       "entry_liquidity_usd": 24456.3915,
-      "last_checked_at": "2026-12-18T20:04:02.228432+00:00",
-      "current_price_usd": 5.764942596030245e-05,
-      "current_market_cap_usd": 54030.7983885063,
-      "current_liquidity_usd": 16702.6697,
-      "current_multiple": 0.422,
+      "last_checked_at": "2026-12-18T23:42:09.028507+00:00",
+      "current_price_usd": 6.77309689553643e-05,
+      "current_market_cap_usd": 63479.5276378835,
+      "current_liquidity_usd": 18143.9996,
+      "current_multiple": 0.496,
       "ath_price_usd": 0.00015294760131754286,
       "ath_multiple": 1.12,
       "ath_at": "2026-12-14T09:20:21.814050+00:00",
@@ -653,7 +660,8 @@
         0.349,
         0.445,
         0.46,
-        0.422
+        0.422,
+        0.496
       ]
     },
     "solana:ctAdHpqLb6XFdKMjhKHRnv28uP6pe3f66ABUDv7CKhG": {
@@ -664,11 +672,11 @@
       "entry_price_usd": 0.0002884181985821233,
       "entry_market_cap_usd": 270730.316913588,
       "entry_liquidity_usd": 53773.2909,
-      "last_checked_at": "2026-12-18T20:04:02.228432+00:00",
-      "current_price_usd": 3.570718793521358e-05,
-      "current_market_cap_usd": 34485.793208148,
-      "current_liquidity_usd": 19196.982,
-      "current_multiple": 0.124,
+      "last_checked_at": "2026-12-18T23:42:09.028507+00:00",
+      "current_price_usd": 3.474004605816246e-05,
+      "current_market_cap_usd": 33551.7332386913,
+      "current_liquidity_usd": 19169.3587,
+      "current_multiple": 0.12,
       "ath_price_usd": 0.0002884181985821233,
       "ath_multiple": 1.0,
       "ath_at": "2026-12-11T07:14:01.626774+00:00",
@@ -695,7 +703,8 @@
         0.087,
         0.096,
         0.103,
-        0.124
+        0.124,
+        0.12
       ]
     },
     "solana:GR2Fb1RPzX6xqwFEx1TF3hNAuckDhxvG21Vqf2yNz5JL": {
@@ -706,11 +715,11 @@
       "entry_price_usd": 0.00044949561577827733,
       "entry_market_cap_usd": 432493.658605883,
       "entry_liquidity_usd": 54303.7944,
-      "last_checked_at": "2026-12-18T20:04:02.228432+00:00",
-      "current_price_usd": 9.430222127931695e-05,
-      "current_market_cap_usd": 90734.3557507172,
-      "current_liquidity_usd": 26042.0988,
-      "current_multiple": 0.21,
+      "last_checked_at": "2026-12-18T23:42:09.028507+00:00",
+      "current_price_usd": 0.00010575899983735057,
+      "current_market_cap_usd": 100526.967162852,
+      "current_liquidity_usd": 27682.682,
+      "current_multiple": 0.235,
       "ath_price_usd": 0.0004557783007805826,
       "ath_multiple": 1.014,
       "ath_at": "2026-12-11T07:15:10.213461+00:00",
@@ -737,7 +746,8 @@
         0.277,
         0.291,
         0.301,
-        0.21
+        0.21,
+        0.235
       ]
     },
     "solana:1EZ9JtLTgvYYSqkYsmT2ai5EWrd4Ua7Ea7ADy2nN3PH": {
@@ -748,11 +758,11 @@
       "entry_price_usd": 0.00017204730285378964,
       "entry_market_cap_usd": 171531.417961675,
       "entry_liquidity_usd": 41645.4023,
-      "last_checked_at": "2026-12-18T20:04:02.228432+00:00",
-      "current_price_usd": 3.293134640000383e-05,
-      "current_market_cap_usd": 32363.4156768687,
-      "current_liquidity_usd": 17603.0679,
-      "current_multiple": 0.191,
+      "last_checked_at": "2026-12-18T23:42:09.028507+00:00",
+      "current_price_usd": 2.910935306077231e-05,
+      "current_market_cap_usd": 28607.3360536971,
+      "current_liquidity_usd": 16455.2822,
+      "current_multiple": 0.169,
       "ath_price_usd": 0.00017205000375565408,
       "ath_multiple": 1.0,
       "ath_at": "2026-12-12T15:07:16.767816+00:00",
@@ -778,7 +788,8 @@
         0.132,
         0.189,
         0.184,
-        0.191
+        0.191,
+        0.169
       ]
     },
     "solana:DigUmC14GLt7egv9Tg37qrb4AggPoytumMQd1zNK3PEM": {
@@ -789,11 +800,11 @@
       "entry_price_usd": 9.076447323608147e-05,
       "entry_market_cap_usd": 90764.47324,
       "entry_liquidity_usd": 20733.979,
-      "last_checked_at": "2026-12-18T20:04:02.228432+00:00",
-      "current_price_usd": 1.6645832134943214e-05,
-      "current_market_cap_usd": 16643.1740740346,
-      "current_liquidity_usd": 10682.2783,
-      "current_multiple": 0.183,
+      "last_checked_at": "2026-12-18T23:42:09.028507+00:00",
+      "current_price_usd": 1.560799906606414e-05,
+      "current_market_cap_usd": 15605.5067383033,
+      "current_liquidity_usd": 10516.8635,
+      "current_multiple": 0.172,
       "ath_price_usd": 0.0002681772000823093,
       "ath_multiple": 2.955,
       "ath_at": "2026-12-13T20:57:28.681318+00:00",
@@ -821,7 +832,8 @@
         0.169,
         0.157,
         0.123,
-        0.183
+        0.183,
+        0.172
       ]
     },
     "solana:45YzTFoNHrkgvg2UDmCGGALhYcarVXutu3C3Y4bwBkWX": {
@@ -832,11 +844,11 @@
       "entry_price_usd": 0.0002810795443235004,
       "entry_market_cap_usd": 269348.307806584,
       "entry_liquidity_usd": 41517.5302,
-      "last_checked_at": "2026-12-18T20:04:02.228432+00:00",
-      "current_price_usd": 0.0002828521708541607,
-      "current_market_cap_usd": 265967.699942059,
-      "current_liquidity_usd": 49440.1865,
-      "current_multiple": 1.006,
+      "last_checked_at": "2026-12-18T23:42:09.028507+00:00",
+      "current_price_usd": 0.00020131568951867735,
+      "current_market_cap_usd": 191471.836575985,
+      "current_liquidity_usd": 41848.264,
+      "current_multiple": 0.716,
       "ath_price_usd": 0.0003099086162232824,
       "ath_multiple": 1.103,
       "ath_at": "2026-12-17T08:26:08.861779+00:00",
@@ -861,7 +873,8 @@
         0.665,
         0.583,
         0.702,
-        1.006
+        1.006,
+        0.716
       ]
     },
     "solana:8M5d7mEbAaGd6TZaQU96M15XHqevJAe8iUdHvdqazdjJ": {
@@ -872,11 +885,11 @@
       "entry_price_usd": 3.342129513004752e-05,
       "entry_market_cap_usd": 32803.7003976628,
       "entry_liquidity_usd": 13448.4084,
-      "last_checked_at": "2026-12-18T20:04:02.228432+00:00",
-      "current_price_usd": 5.3137302886869295e-06,
-      "current_market_cap_usd": 5214.7704968828,
-      "current_liquidity_usd": 4599.9445,
-      "current_multiple": 0.159,
+      "last_checked_at": "2026-12-18T23:42:09.028507+00:00",
+      "current_price_usd": 5.181033346080766e-06,
+      "current_market_cap_usd": 5084.5448238156,
+      "current_liquidity_usd": 4690.7526,
+      "current_multiple": 0.155,
       "ath_price_usd": 3.342129513004752e-05,
       "ath_multiple": 1.0,
       "ath_at": "2026-12-12T15:06:09.705503+00:00",
@@ -901,7 +914,8 @@
         0.142,
         0.136,
         0.138,
-        0.159
+        0.159,
+        0.155
       ]
     },
     "solana:HBrSbaiVC3aMwbMLgz3HgjfmA2oftSoPShweqY1Bfq6M": {
@@ -912,11 +926,11 @@
       "entry_price_usd": 4.698198640976998e-05,
       "entry_market_cap_usd": 48097.3401443017,
       "entry_liquidity_usd": 14168.5481,
-      "last_checked_at": "2026-12-18T20:04:02.228432+00:00",
-      "current_price_usd": 3.3841694680314227e-06,
-      "current_market_cap_usd": 3290.4745505772,
-      "current_liquidity_usd": 3844.3778,
-      "current_multiple": 0.072,
+      "last_checked_at": "2026-12-18T23:42:09.028507+00:00",
+      "current_price_usd": 3.823437034852472e-06,
+      "current_market_cap_usd": 3717.5804516778,
+      "current_liquidity_usd": 4051.7427,
+      "current_multiple": 0.081,
       "ath_price_usd": 4.698198640976998e-05,
       "ath_multiple": 1.0,
       "ath_at": "2026-12-13T05:57:34.638429+00:00",
@@ -940,7 +954,8 @@
         0.103,
         0.094,
         0.101,
-        0.072
+        0.072,
+        0.081
       ]
     },
     "solana:5YKGbzxj6pu3tvoFXi4hvNfA8hNWKhq7ruFqvsco5kh4": {
@@ -951,11 +966,11 @@
       "entry_price_usd": 0.00010806573219402509,
       "entry_market_cap_usd": 105179.320495203,
       "entry_liquidity_usd": 24867.3637,
-      "last_checked_at": "2026-12-18T20:04:02.228432+00:00",
-      "current_price_usd": 1.6556753365358343e-05,
-      "current_market_cap_usd": 16113.6908422706,
-      "current_liquidity_usd": 9223.2851,
-      "current_multiple": 0.153,
+      "last_checked_at": "2026-12-18T23:42:09.028507+00:00",
+      "current_price_usd": 1.5377329028879587e-05,
+      "current_market_cap_usd": 14965.8281688407,
+      "current_liquidity_usd": 8828.4702,
+      "current_multiple": 0.142,
       "ath_price_usd": 0.00010990349460677239,
       "ath_multiple": 1.017,
       "ath_at": "2026-12-13T20:57:28.681318+00:00",
@@ -978,7 +993,8 @@
         0.144,
         0.172,
         0.16,
-        0.153
+        0.153,
+        0.142
       ]
     },
     "solana:AYvh3uiCUGTsrhgzBL6gqCRhbmLCpSqsztyc2qo8Xrhk": {
@@ -989,11 +1005,11 @@
       "entry_price_usd": 0.00020756453395529147,
       "entry_market_cap_usd": 203352.203335371,
       "entry_liquidity_usd": 44395.7474,
-      "last_checked_at": "2026-12-18T20:04:02.228432+00:00",
-      "current_price_usd": 0.00018352861897080554,
-      "current_market_cap_usd": 179755.698310575,
-      "current_liquidity_usd": 42676.4151,
-      "current_multiple": 0.884,
+      "last_checked_at": "2026-12-18T23:42:09.028507+00:00",
+      "current_price_usd": 0.00018143216613285412,
+      "current_market_cap_usd": 177702.343596373,
+      "current_liquidity_usd": 42683.9402,
+      "current_multiple": 0.874,
       "ath_price_usd": 0.00023794760095502502,
       "ath_multiple": 1.146,
       "ath_at": "2026-12-14T09:20:21.814050+00:00",
@@ -1016,7 +1032,8 @@
         0.243,
         0.238,
         0.724,
-        0.884
+        0.884,
+        0.874
       ]
     },
     "ethereum:0x855aaddfdb96cfaaf6088185ad71e95aebd7cf4a389037ce6aea95643ce3a002": {
@@ -1027,7 +1044,7 @@
       "entry_price_usd": 0.000283996256678271,
       "entry_market_cap_usd": 261655.007250208,
       "entry_liquidity_usd": 38367.6467,
-      "last_checked_at": "2026-12-18T20:04:02.228432+00:00",
+      "last_checked_at": "2026-12-18T23:42:09.028507+00:00",
       "current_price_usd": 1.39023949049842e-06,
       "current_market_cap_usd": 1362.0850715805,
       "current_liquidity_usd": 1457.967,
@@ -1054,6 +1071,7 @@
         0.005,
         0.005,
         0.005,
+        0.005,
         0.005
       ]
     },
@@ -1065,7 +1083,7 @@
       "entry_price_usd": 8.28534663350277e-05,
       "entry_market_cap_usd": 82558.2302473759,
       "entry_liquidity_usd": 20706.8852,
-      "last_checked_at": "2026-12-18T20:04:02.228432+00:00",
+      "last_checked_at": "2026-12-18T23:42:09.028507+00:00",
       "current_price_usd": 1.40584774894914e-06,
       "current_market_cap_usd": 1400.838218143,
       "current_liquidity_usd": 1425.2808,
@@ -1092,6 +1110,7 @@
         0.017,
         0.017,
         0.017,
+        0.017,
         0.017
       ]
     },
@@ -1103,11 +1122,11 @@
       "entry_price_usd": 0.00042039132041257445,
       "entry_market_cap_usd": 415436.443201263,
       "entry_liquidity_usd": 47827.0053,
-      "last_checked_at": "2026-12-18T20:04:02.228432+00:00",
-      "current_price_usd": 7.20585936598735e-05,
-      "current_market_cap_usd": 69684.5002239271,
-      "current_liquidity_usd": 22625.251,
-      "current_multiple": 0.171,
+      "last_checked_at": "2026-12-18T23:42:09.028507+00:00",
+      "current_price_usd": 6.153901595216339e-05,
+      "current_market_cap_usd": 60405.0017046765,
+      "current_liquidity_usd": 20843.0984,
+      "current_multiple": 0.146,
       "ath_price_usd": 0.00042039132041257445,
       "ath_multiple": 1.0,
       "ath_at": "2026-12-14T09:19:20.393080+00:00",
@@ -1129,7 +1148,8 @@
         0.151,
         0.203,
         0.164,
-        0.171
+        0.171,
+        0.146
       ]
     },
     "base:0xc01c38cec8b3744dcf15fd1519fe86bb2335d40310484d90aa491c59d3cbea2b": {
@@ -1140,11 +1160,11 @@
       "entry_price_usd": 0.000141250115746612,
       "entry_market_cap_usd": 143435.805,
       "entry_liquidity_usd": 44825.4933,
-      "last_checked_at": "2026-12-18T20:04:02.228432+00:00",
-      "current_price_usd": 4.25118651905592e-05,
-      "current_market_cap_usd": 39494.0254635582,
-      "current_liquidity_usd": 22831.3184,
-      "current_multiple": 0.301,
+      "last_checked_at": "2026-12-18T23:42:09.028507+00:00",
+      "current_price_usd": 4.93272721036367e-05,
+      "current_market_cap_usd": 45825.6190750135,
+      "current_liquidity_usd": 25281.9273,
+      "current_multiple": 0.349,
       "ath_price_usd": 0.000237510101007536,
       "ath_multiple": 1.681,
       "ath_at": "2026-12-16T13:55:26.387944+00:00",
@@ -1164,7 +1184,8 @@
         0.567,
         0.631,
         0.355,
-        0.301
+        0.301,
+        0.349
       ]
     },
     "solana:4DNqigiczGitsusk9pkBZfQnWfV2STZbWLVYHzxpMGPv": {
@@ -1175,11 +1196,11 @@
       "entry_price_usd": 0.0004158750535715151,
       "entry_market_cap_usd": 393247.063587462,
       "entry_liquidity_usd": 47339.4443,
-      "last_checked_at": "2026-12-18T20:04:02.228432+00:00",
-      "current_price_usd": 0.00044710343503554884,
-      "current_market_cap_usd": 422774.815549698,
-      "current_liquidity_usd": 51532.3108,
-      "current_multiple": 1.075,
+      "last_checked_at": "2026-12-18T23:42:09.028507+00:00",
+      "current_price_usd": 0.0004257451528081107,
+      "current_market_cap_usd": 402574.140978204,
+      "current_liquidity_usd": 50173.2155,
+      "current_multiple": 1.024,
       "ath_price_usd": 0.00047555832419351275,
       "ath_multiple": 1.144,
       "ath_at": "2026-12-18T08:48:16.434261+00:00",
@@ -1198,7 +1219,8 @@
         0.862,
         1.144,
         1.13,
-        1.075
+        1.075,
+        1.024
       ]
     },
     "solana:7HwiP9EB6URn4t7LXu9KFbKB6KwmM9GxTGaruBJtd5sg": {
@@ -1209,11 +1231,11 @@
       "entry_price_usd": 0.0005229182255484206,
       "entry_market_cap_usd": 488546.927117433,
       "entry_liquidity_usd": 54775.924,
-      "last_checked_at": "2026-12-18T20:04:02.228432+00:00",
-      "current_price_usd": 0.000295270824164577,
-      "current_market_cap_usd": 283646.440616462,
-      "current_liquidity_usd": 43969.3504,
-      "current_multiple": 0.565,
+      "last_checked_at": "2026-12-18T23:42:09.028507+00:00",
+      "current_price_usd": 0.0002679552621779465,
+      "current_market_cap_usd": 260102.465834982,
+      "current_liquidity_usd": 41902.2809,
+      "current_multiple": 0.512,
       "ath_price_usd": 0.0005454226704931195,
       "ath_multiple": 1.043,
       "ath_at": "2026-12-17T19:52:02.855995+00:00",
@@ -1232,7 +1254,8 @@
         0.814,
         0.745,
         0.623,
-        0.565
+        0.565,
+        0.512
       ]
     },
     "solana:84ur2ZfNvubS6cw8WzRGFfiUQLioYw7c81NuR7ctfsh7": {
@@ -1243,11 +1266,11 @@
       "entry_price_usd": 0.00040169321225833065,
       "entry_market_cap_usd": 389817.375111761,
       "entry_liquidity_usd": 49747.9375,
-      "last_checked_at": "2026-12-18T20:04:02.228432+00:00",
-      "current_price_usd": 0.0004891093436920258,
-      "current_market_cap_usd": 471343.268529065,
-      "current_liquidity_usd": 58403.661,
-      "current_multiple": 1.218,
+      "last_checked_at": "2026-12-18T23:42:09.028507+00:00",
+      "current_price_usd": 0.00033741027443029447,
+      "current_market_cap_usd": 331042.007523519,
+      "current_liquidity_usd": 49384.1029,
+      "current_multiple": 0.84,
       "ath_price_usd": 0.0004891093436920258,
       "ath_multiple": 1.218,
       "ath_at": "2026-12-18T20:04:02.228432+00:00",
@@ -1265,7 +1288,8 @@
         0.471,
         0.618,
         0.681,
-        1.218
+        1.218,
+        0.84
       ]
     },
     "solana:4YSRkyPsDQzvxxaqGy4z2pVcZ2WMSTyhh2bqkoysRFYj": {
@@ -1276,11 +1300,11 @@
       "entry_price_usd": 4.500633299598999e-05,
       "entry_market_cap_usd": 43131.8052231182,
       "entry_liquidity_usd": 13890.0934,
-      "last_checked_at": "2026-12-18T20:04:02.228432+00:00",
-      "current_price_usd": 3.386072819819663e-05,
-      "current_market_cap_usd": 32450.4134297261,
-      "current_liquidity_usd": 12526.1212,
-      "current_multiple": 0.752,
+      "last_checked_at": "2026-12-18T23:42:09.028507+00:00",
+      "current_price_usd": 3.618329110346557e-05,
+      "current_market_cap_usd": 33898.0848944392,
+      "current_liquidity_usd": 12733.3802,
+      "current_multiple": 0.804,
       "ath_price_usd": 6.887659606302104e-05,
       "ath_multiple": 1.53,
       "ath_at": "2026-12-17T08:26:08.861779+00:00",
@@ -1298,7 +1322,8 @@
         0.621,
         1.019,
         0.974,
-        0.752
+        0.752,
+        0.804
       ]
     },
     "solana:HptCNkbHeCKARmC6nzNRaRKDBtxk5qHDuVJ9224MjNKq": {
@@ -1309,11 +1334,11 @@
       "entry_price_usd": 0.00015792390610929415,
       "entry_market_cap_usd": 153745.254789719,
       "entry_liquidity_usd": 26895.9633,
-      "last_checked_at": "2026-12-18T20:04:02.228432+00:00",
-      "current_price_usd": 0.00020485618728731468,
-      "current_market_cap_usd": 199435.135169186,
-      "current_liquidity_usd": 32812.7872,
-      "current_multiple": 1.297,
+      "last_checked_at": "2026-12-18T23:42:09.028507+00:00",
+      "current_price_usd": 0.00014758995676280215,
+      "current_market_cap_usd": 143684.324949956,
+      "current_liquidity_usd": 27760.9135,
+      "current_multiple": 0.935,
       "ath_price_usd": 0.00021364174531621698,
       "ath_multiple": 1.353,
       "ath_at": "2026-12-17T15:17:03.624276+00:00",
@@ -1331,7 +1356,8 @@
         0.441,
         0.665,
         0.946,
-        1.297
+        1.297,
+        0.935
       ]
     },
     "solana:FXKT46S6or8Y9UgFoEBCHNfRZZH5rqGzFcWmgcMEwthw": {
@@ -1342,11 +1368,11 @@
       "entry_price_usd": 0.0002014771867037465,
       "entry_market_cap_usd": 193915.358293658,
       "entry_liquidity_usd": 33656.9836,
-      "last_checked_at": "2026-12-18T20:04:02.228432+00:00",
-      "current_price_usd": 0.00012844060226346922,
-      "current_market_cap_usd": 123594.875050164,
-      "current_liquidity_usd": 28739.4087,
-      "current_multiple": 0.637,
+      "last_checked_at": "2026-12-18T23:42:09.028507+00:00",
+      "current_price_usd": 0.0001629979937179409,
+      "current_market_cap_usd": 155387.839172416,
+      "current_liquidity_usd": 32274.0066,
+      "current_multiple": 0.809,
       "ath_price_usd": 0.00020259820631557195,
       "ath_multiple": 1.006,
       "ath_at": "2026-12-17T02:12:11.728072+00:00",
@@ -1363,7 +1389,8 @@
         0.399,
         0.765,
         0.572,
-        0.637
+        0.637,
+        0.809
       ]
     },
     "solana:2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4": {
@@ -1374,11 +1401,11 @@
       "entry_price_usd": 0.00011985548167293386,
       "entry_market_cap_usd": 116522.033818078,
       "entry_liquidity_usd": 37685.598,
-      "last_checked_at": "2026-12-18T20:04:02.228432+00:00",
-      "current_price_usd": 8.222689367690567e-05,
-      "current_market_cap_usd": 79939.2037655522,
-      "current_liquidity_usd": 31305.6084,
-      "current_multiple": 0.686,
+      "last_checked_at": "2026-12-18T23:42:09.028507+00:00",
+      "current_price_usd": 8.571817296357224e-05,
+      "current_market_cap_usd": 83333.3498079954,
+      "current_liquidity_usd": 31873.9607,
+      "current_multiple": 0.715,
       "ath_price_usd": 0.0001552068882193158,
       "ath_multiple": 1.295,
       "ath_at": "2026-12-17T19:52:02.855995+00:00",
@@ -1393,7 +1420,8 @@
         0.912,
         0.882,
         0.853,
-        0.686
+        0.686,
+        0.715
       ]
     },
     "solana:8568AmsdCRfwgV4Ch7yxdsQUK7xbshd2MfjzuTb5EB8u": {
@@ -1404,11 +1432,11 @@
       "entry_price_usd": 0.00023347811327600966,
       "entry_market_cap_usd": 241547.020888867,
       "entry_liquidity_usd": 31381.2413,
-      "last_checked_at": "2026-12-18T20:04:02.228432+00:00",
-      "current_price_usd": 9.461273123750812e-05,
-      "current_market_cap_usd": 94484.6548733899,
-      "current_liquidity_usd": 19689.0252,
-      "current_multiple": 0.405,
+      "last_checked_at": "2026-12-18T23:42:09.028507+00:00",
+      "current_price_usd": 8.181570121831178e-05,
+      "current_market_cap_usd": 81704.9480728645,
+      "current_liquidity_usd": 18353.1793,
+      "current_multiple": 0.35,
       "ath_price_usd": 0.0002465462817888254,
       "ath_multiple": 1.056,
       "ath_at": "2026-12-17T15:17:03.624276+00:00",
@@ -1423,7 +1451,8 @@
         0.316,
         0.344,
         0.361,
-        0.405
+        0.405,
+        0.35
       ]
     },
     "ethereum:0x5becf0dbfde730443998018d82d45595b6fc77e881d18a0d37871934fce579e0": {
@@ -1434,11 +1463,11 @@
       "entry_price_usd": 0.065487300874914,
       "entry_market_cap_usd": 440290.577239223,
       "entry_liquidity_usd": 181022.9324,
-      "last_checked_at": "2026-12-18T20:04:02.228432+00:00",
-      "current_price_usd": 0.113142877533469,
-      "current_market_cap_usd": 784109.84648665,
-      "current_liquidity_usd": 235527.9839,
-      "current_multiple": 1.728,
+      "last_checked_at": "2026-12-18T23:42:09.028507+00:00",
+      "current_price_usd": 0.108155277975522,
+      "current_market_cap_usd": 753437.396196684,
+      "current_liquidity_usd": 232740.3341,
+      "current_multiple": 1.652,
       "ath_price_usd": 0.113142877533469,
       "ath_multiple": 1.728,
       "ath_at": "2026-12-18T20:04:02.228432+00:00",
@@ -1453,7 +1482,8 @@
         1.605,
         1.233,
         1.364,
-        1.728
+        1.728,
+        1.652
       ]
     },
     "solana:9A5Uk6wwzNtHYqjzSFwiSgjemGQAKj3A3dK5e4g497fv": {
@@ -1464,11 +1494,11 @@
       "entry_price_usd": 8.392208625139082e-05,
       "entry_market_cap_usd": 79409.5289194151,
       "entry_liquidity_usd": 19449.0934,
-      "last_checked_at": "2026-12-18T20:04:02.228432+00:00",
-      "current_price_usd": 1.651596418100392e-05,
-      "current_market_cap_usd": 15642.0421486139,
-      "current_liquidity_usd": 8520.0464,
-      "current_multiple": 0.197,
+      "last_checked_at": "2026-12-18T23:42:09.028507+00:00",
+      "current_price_usd": 1.1538206969290775e-05,
+      "current_market_cap_usd": 10927.6768693119,
+      "current_liquidity_usd": 6845.3865,
+      "current_multiple": 0.137,
       "ath_price_usd": 8.392208625139082e-05,
       "ath_multiple": 1.0,
       "ath_at": "2026-12-18T08:47:43.059273+00:00",
@@ -1479,7 +1509,8 @@
         1.0,
         0.991,
         0.355,
-        0.197
+        0.197,
+        0.137
       ]
     },
     "solana:AtSa88jubpmpBWzq31RrdNgMJSbiGxSv7MZXX68y14yu": {
@@ -1490,11 +1521,11 @@
       "entry_price_usd": 3.4560162174832e-05,
       "entry_market_cap_usd": 33779.6677671427,
       "entry_liquidity_usd": 12420.8793,
-      "last_checked_at": "2026-12-18T20:04:02.228432+00:00",
-      "current_price_usd": 2.132265545730073e-05,
-      "current_market_cap_usd": 20667.0859228723,
-      "current_liquidity_usd": 10137.1736,
-      "current_multiple": 0.617,
+      "last_checked_at": "2026-12-18T23:42:09.028507+00:00",
+      "current_price_usd": 1.910712678572084e-05,
+      "current_market_cap_usd": 18675.6182385956,
+      "current_liquidity_usd": 9609.7237,
+      "current_multiple": 0.553,
       "ath_price_usd": 3.4560162174832e-05,
       "ath_multiple": 1.0,
       "ath_at": "2026-12-18T15:33:17.063899+00:00",
@@ -1504,7 +1535,8 @@
       "multiple_history": [
         1.0,
         0.997,
-        0.617
+        0.617,
+        0.553
       ]
     }
   },
