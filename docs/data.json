@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T14:41:17.201639+00:00",
+  "last_updated": "2026-12-19T16:41:34.933070+00:00",
   "wallet_activity": [
     {
       "label": "Smart Money (auto, 8x)",
@@ -2940,6 +2940,60 @@
       "evidence_tokens": [
         "ethereum:SEPE:0x812fe8d152284e2fca54329c802ecad475d5daa3",
         "ethereum:QPEPE:0x5e87a330bd328c18392c8466bc27c53d8b2accf7"
+      ]
+    },
+    {
+      "address": "0x0de3483e73e75a25bc187b04fa8dce2d9860b2fc",
+      "chain": "ethereum",
+      "appearances": 2,
+      "evidence_tokens": [
+        "ethereum:Banthropic:0x553b1d6a812657a3e2a925e664b9788472324567",
+        "ethereum:Banthropic:0x6a0a9e118a2c3f7949ca88a7276667bf38abf8f1"
+      ]
+    },
+    {
+      "address": "0x923eb5fbc43fe857b74d98080441e8fb9eaf19f2",
+      "chain": "ethereum",
+      "appearances": 2,
+      "evidence_tokens": [
+        "ethereum:Banthropic:0x553b1d6a812657a3e2a925e664b9788472324567",
+        "ethereum:Banthropic:0x6a0a9e118a2c3f7949ca88a7276667bf38abf8f1"
+      ]
+    },
+    {
+      "address": "0x35bbf2a37266b71ed756b439972e61745bde3f8c",
+      "chain": "ethereum",
+      "appearances": 2,
+      "evidence_tokens": [
+        "ethereum:Banthropic:0x553b1d6a812657a3e2a925e664b9788472324567",
+        "ethereum:Banthropic:0x6a0a9e118a2c3f7949ca88a7276667bf38abf8f1"
+      ]
+    },
+    {
+      "address": "0xbd9a0c666df8ca398ca656f70a87bed34e79cb8b",
+      "chain": "ethereum",
+      "appearances": 2,
+      "evidence_tokens": [
+        "ethereum:Banthropic:0x553b1d6a812657a3e2a925e664b9788472324567",
+        "ethereum:Banthropic:0x6a0a9e118a2c3f7949ca88a7276667bf38abf8f1"
+      ]
+    },
+    {
+      "address": "0x6d8b22a7573ced7a258deb8d249145d55a649b63",
+      "chain": "ethereum",
+      "appearances": 2,
+      "evidence_tokens": [
+        "ethereum:Banthropic:0x553b1d6a812657a3e2a925e664b9788472324567",
+        "ethereum:Banthropic:0x6a0a9e118a2c3f7949ca88a7276667bf38abf8f1"
+      ]
+    },
+    {
+      "address": "0xa29a6a511c6f2cf1b427d0b407ff2df0c6998f6c",
+      "chain": "ethereum",
+      "appearances": 2,
+      "evidence_tokens": [
+        "ethereum:Banthropic:0x553b1d6a812657a3e2a925e664b9788472324567",
+        "ethereum:Banthropic:0x6a0a9e118a2c3f7949ca88a7276667bf38abf8f1"
       ]
     }
   ],
