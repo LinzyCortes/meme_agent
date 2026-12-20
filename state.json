@@ -1,9 +1,5 @@
 {
   "seen_txs": [
-    "0xbde51f84eafbad3cc4f99d77f0da995ed82de39e20d9ab7d547962abdae0534d",
-    "0x39b849e3e8d1374c32541cd0be411fb49cb7c73622644de50388be6c42ae1dc4",
-    "0xf9107c1bff16ec38a31a168b553fa7f8295e774eb54c949ae184913e7c5f6a9c",
-    "0x514759e3c60ebf06fbf6355bca16cd6668a29e339deddab1cd8899ce0d588577",
     "0x09f3c03ef768ac353e3c692c1c34d74d103131e60ca040dd3e2c3ab65fc98f7f",
     "0x607d75193690a37e9b9cbd28d59ac8e682d61a2457e087a7cb2626633ff853fa",
     "0xf033ce78d189e4194ec8b3314358449c3e48912ea4dccfacedb0d3d5133b1947",
@@ -1999,7 +1995,11 @@
     "0xe706ec4477f1615061dd414302429ac84d384502bf77a3914b84c9fbae67e635",
     "0x9bfd15724b17da6644b70fee8cbfb27e70d39ab8b9f11528f2bd7073c7844900",
     "0x06ccc999608786b4eac04c3ee3e3d681633e9329decce9f0da52e8656860c5a3",
-    "0xfe93e84b4959b08d0e8b900596b6e47db1ac89fe579341a820c615f470fcc558"
+    "0xfe93e84b4959b08d0e8b900596b6e47db1ac89fe579341a820c615f470fcc558",
+    "0xe4f05d0ccccf046f59144337f61146aea050a82621b85b9099cda4555206d760",
+    "0x15bb0db40dde4ea2bd4c4afe7738c6e3d761bfcd2744078d22d1cb650968fc59",
+    "0xaefcb6ad58d7b94b861dc2f921fa0d1cff6a036800c1ba10fc76a07522eb59e2",
+    "0x9e31a97b9ef7c0cce262f368f5c4f021fdf9434b273505d1abee62a89ad146cf"
   ],
   "seen_tokens": [
     "solana:2idKXG1UGHXeS4UezZV6776dCuEiB8y4aRGzvLvhXL8u",
@@ -2407,6 +2407,7 @@
     "solana:CzGu3WootvgmcWvABbeqPWydzrQNbBXw9mt8rW7SWKvX",
     "solana:ADCCBcyxPCS8CqJcY4m91fVmiXHJvk3FQiTZ37VSvae4",
     "solana:6eMaUrWY1afBLtTy399MaKKLx9CfTKaESy8eZJwNxQZa",
-    "solana:BabcnE15JW3yhbn9FhaNc3pbi88r73N29Bvz7Pcpn98U"
+    "solana:BabcnE15JW3yhbn9FhaNc3pbi88r73N29Bvz7Pcpn98U",
+    "ethereum:0x9e2d87c88e1442b3386aeb8f1e5d1a26f5fca688"
   ]
 }
